@@ -3,6 +3,11 @@ on:
   push:
   pull_request:
   workflow_dispatch:
+    inputs:
+      use_model:
+        description: Use a hosted model in addition to public jobs feeds
+        type: boolean
+        default: false
 
 permissions:
   contents: read
@@ -38,13 +43,26 @@ jobs:
           OPENAI_API_KEY: ${{ secrets.SCOUT_VERIFICATION_KEY || github.token }}
           OPENAI_BASE_URL: ${{ vars.SCOUT_VERIFICATION_URL || 'https://models.github.ai/inference' }}
           OPENAI_MODEL: ${{ vars.SCOUT_VERIFICATION_MODEL || 'openai/gpt-4.1-mini' }}
+          USE_MODEL: ${{ inputs.use_model }}
         run: |
           set -o pipefail
           mkdir -p output/clear output/ambiguous
-          python -m scout.cli --role "Software Engineer" --location "San Francisco, CA" --out output/clear | tee output/clear/terminal.txt
+          flags=()
+          if [[ "$USE_MODEL" != true ]]; then flags+=(--rules-only); fi
+          python -m scout.cli "${flags[@]}" --role "Software Engineer" --location "San Francisco, CA" --out output/clear | tee output/clear/terminal.txt
           printf 'not sure\nAustin, TX\nSoftware Engineer\n' |
-            python -m scout.cli --role Engineer --location Texas --out output/ambiguous | tee output/ambiguous/terminal.txt
-          python -c "import json,pathlib; bs=[json.loads(p.read_text()) for p in pathlib.Path('output').glob('*/brief.json')]; assert len(bs)==2; assert all(b['evidence'] for b in bs); assert any(a['selected_by']=='model' for b in bs for a in b['run_notes']['search_attempts']); assert any(b['run_notes']['analysis_batches'].get('model') for b in bs)"
+            python -m scout.cli "${flags[@]}" --role Engineer --location Texas --out output/ambiguous | tee output/ambiguous/terminal.txt
+          python - <<'PY'
+          import json, os
+          from pathlib import Path
+
+          briefs = [json.loads(path.read_text()) for path in Path('output').glob('*/brief.json')]
+          assert len(briefs) == 2 and all(brief['evidence'] for brief in briefs)
+          if os.environ['USE_MODEL'] == 'true':
+              assert any(attempt['selected_by'] == 'model' for brief in briefs
+                         for attempt in brief['run_notes']['search_attempts'])
+              assert any(brief['run_notes']['analysis_batches'].get('model') for brief in briefs)
+          PY
       - uses: actions/upload-artifact@v4
         if: always()
         with:
