@@ -2,7 +2,7 @@
 
 Turn a hiring request into a brief with observed demand, advertised pay, required skills, and a directional hiring outlook. Every insight carries a confidence tag and a supporting posting count. The JSON links the claims to per-posting evidence.
 
-[Open the live web app](https://talent-market-scout.csx-wi26-demo-b7f2.workers.dev/). Try the ambiguous example, then enter a job title and city to watch the graph resume. Both download formats include evidence links and run notes.
+[Open the Joveo assessment demo](https://joveo-talent-market-scout.pages.dev/). Try the ambiguous example, then enter a job title and city to watch the graph resume. Both download formats include evidence links and run notes.
 
 ## Run it
 
@@ -64,7 +64,7 @@ LangChain binds `search_jobs` to the model. The graph validates its proposed tit
 
 ## Hosted web demo
 
-The Cloudflare deployment runs a JavaScript LangGraph port in the browser. The graph keeps checkpoints within the open tab and uses Cloudflare Workers AI for search planning. The web demo uses the live Greenhouse feeds, caps analysis at 150 ads, and extracts skills with a bounded dictionary. The Worker sets a shared daily model allowance. When model planning is unavailable, the demo executes its standard live search and records the fallback in the brief.
+The public Cloudflare Pages address forwards requests to the app's Cloudflare Worker. The deployment runs a JavaScript LangGraph port in the browser. The graph keeps checkpoints within the open tab and uses Cloudflare Workers AI for search planning. The web demo uses the live Greenhouse feeds, caps analysis at 150 ads, and extracts skills with a bounded dictionary. The Worker sets a shared daily model allowance. When model planning is unavailable, the demo executes its standard live search and records the fallback in the brief.
 
 From `web/`, run `pnpm install --frozen-lockfile`, `pnpm test`, and `pnpm build`. The output in `dist/` is served as Worker assets. The Worker uses `ASSETS`, `AI`, and a SQLite-backed `ModelBudget` binding named `MODEL_BUDGET`.
 
