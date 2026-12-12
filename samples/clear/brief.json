@@ -1,0 +1,2151 @@
+{
+  "summary": "The selected employer feeds contained 93 matching open ads for Software Engineer in San Francisco, CA within a 90-day collection window. 26 were first published in the last 30 days, with publication dates available for 93. 27 postings had comparable USD annual pay.",
+  "insights": [
+    {
+      "topic": "Demand and volume",
+      "finding": "93 unique jobs. Leading employers: Anthropic (25), DoorDash USA (20), Gusto (13), Pinterest (12).",
+      "confidence": "Medium",
+      "posting_count": 93,
+      "posting_ids": [
+        "reddit:3663820",
+        "chime:6588937002",
+        "pinterest:3626063",
+        "gusto:3632840",
+        "anthropic:4282859008",
+        "anthropic:4422111008",
+        "pinterest:3650374",
+        "doordashusa:3654036",
+        "anthropic:4585070008",
+        "chime:6584657002",
+        "gusto:3561827",
+        "gusto:3593585",
+        "anthropic:4422923008",
+        "pinterest:3579948",
+        "pinterest:3567111",
+        "gusto:3623117",
+        "anthropic:4578778008",
+        "gusto:3573276",
+        "mongodb:3624238",
+        "gusto:3567367",
+        "pinterest:3603646",
+        "gusto:3534853",
+        "anthropic:4576162008",
+        "anthropic:4574479008",
+        "doordashusa:3618685",
+        "anthropic:4575120008",
+        "pinterest:3575277",
+        "gusto:3613106",
+        "anthropic:4574524008",
+        "anthropic:4570253008",
+        "figma:5235291004",
+        "mongodb:3610116",
+        "figma:5234868004",
+        "anthropic:4445618008",
+        "airbnb:3607874",
+        "pinterest:3487687",
+        "pinterest:3379801",
+        "doordashusa:3602275",
+        "anthropic:4452879008",
+        "doordashusa:3590740",
+        "anthropic:4564525008",
+        "stripe:3532950",
+        "anthropic:4504838008",
+        "asana:3560453",
+        "anthropic:4401693008",
+        "gusto:3567369",
+        "anthropic:4501744008",
+        "doordashusa:3575590",
+        "doordashusa:3545300",
+        "doordashusa:3545299",
+        "doordashusa:3544891",
+        "doordashusa:3544980",
+        "doordashusa:3524079",
+        "doordashusa:3523354",
+        "doordashusa:3522507",
+        "doordashusa:3522309",
+        "doordashusa:3521889",
+        "doordashusa:3505611",
+        "mongodb:3374882",
+        "anthropic:4522147008",
+        "doordashusa:3575608",
+        "reddit:2974756",
+        "chime:6554209002",
+        "chime:6554163002",
+        "chime:6554096002",
+        "pinterest:3521191",
+        "gusto:3569465",
+        "affirm:5892465003",
+        "pinterest:3561876",
+        "pinterest:3560623",
+        "pinterest:3403235",
+        "affirm:5892815003",
+        "affirm:5891644003",
+        "chime:6546484002",
+        "gusto:3551154",
+        "asana:3457075",
+        "anthropic:4553168008",
+        "anthropic:4485484008",
+        "anthropic:4554066008",
+        "anthropic:4553755008",
+        "gusto:3552644",
+        "gusto:3550893",
+        "anthropic:4429370008",
+        "discord:6522187002",
+        "doordashusa:3554395",
+        "anthropic:4550527008",
+        "doordashusa:3552440",
+        "anthropic:4546735008",
+        "mongodb:3523125",
+        "doordashusa:3550137",
+        "anthropic:4513801008",
+        "doordashusa:3536354",
+        "figma:5199854004"
+      ]
+    },
+    {
+      "topic": "Recency",
+      "finding": "26 of 93 dated postings were first published in the last 30 days.",
+      "confidence": "Medium",
+      "posting_count": 93,
+      "posting_ids": [
+        "reddit:3663820",
+        "chime:6588937002",
+        "pinterest:3626063",
+        "gusto:3632840",
+        "anthropic:4282859008",
+        "anthropic:4422111008",
+        "pinterest:3650374",
+        "doordashusa:3654036",
+        "anthropic:4585070008",
+        "chime:6584657002",
+        "gusto:3561827",
+        "gusto:3593585",
+        "anthropic:4422923008",
+        "pinterest:3579948",
+        "pinterest:3567111",
+        "gusto:3623117",
+        "anthropic:4578778008",
+        "gusto:3573276",
+        "mongodb:3624238",
+        "gusto:3567367",
+        "pinterest:3603646",
+        "gusto:3534853",
+        "anthropic:4576162008",
+        "anthropic:4574479008",
+        "doordashusa:3618685",
+        "anthropic:4575120008",
+        "pinterest:3575277",
+        "gusto:3613106",
+        "anthropic:4574524008",
+        "anthropic:4570253008",
+        "figma:5235291004",
+        "mongodb:3610116",
+        "figma:5234868004",
+        "anthropic:4445618008",
+        "airbnb:3607874",
+        "pinterest:3487687",
+        "pinterest:3379801",
+        "doordashusa:3602275",
+        "anthropic:4452879008",
+        "doordashusa:3590740",
+        "anthropic:4564525008",
+        "stripe:3532950",
+        "anthropic:4504838008",
+        "asana:3560453",
+        "anthropic:4401693008",
+        "gusto:3567369",
+        "anthropic:4501744008",
+        "doordashusa:3575590",
+        "doordashusa:3545300",
+        "doordashusa:3545299",
+        "doordashusa:3544891",
+        "doordashusa:3544980",
+        "doordashusa:3524079",
+        "doordashusa:3523354",
+        "doordashusa:3522507",
+        "doordashusa:3522309",
+        "doordashusa:3521889",
+        "doordashusa:3505611",
+        "mongodb:3374882",
+        "anthropic:4522147008",
+        "doordashusa:3575608",
+        "reddit:2974756",
+        "chime:6554209002",
+        "chime:6554163002",
+        "chime:6554096002",
+        "pinterest:3521191",
+        "gusto:3569465",
+        "affirm:5892465003",
+        "pinterest:3561876",
+        "pinterest:3560623",
+        "pinterest:3403235",
+        "affirm:5892815003",
+        "affirm:5891644003",
+        "chime:6546484002",
+        "gusto:3551154",
+        "asana:3457075",
+        "anthropic:4553168008",
+        "anthropic:4485484008",
+        "anthropic:4554066008",
+        "anthropic:4553755008",
+        "gusto:3552644",
+        "gusto:3550893",
+        "anthropic:4429370008",
+        "discord:6522187002",
+        "doordashusa:3554395",
+        "anthropic:4550527008",
+        "doordashusa:3552440",
+        "anthropic:4546735008",
+        "mongodb:3523125",
+        "doordashusa:3550137",
+        "anthropic:4513801008",
+        "doordashusa:3536354",
+        "figma:5199854004"
+      ]
+    },
+    {
+      "topic": "Pay disclosure",
+      "finding": "66/93 detected disclosures (71%).",
+      "confidence": "Medium",
+      "posting_count": 66,
+      "posting_ids": [
+        "reddit:3663820",
+        "chime:6588937002",
+        "anthropic:4282859008",
+        "anthropic:4422111008",
+        "pinterest:3650374",
+        "doordashusa:3654036",
+        "anthropic:4585070008",
+        "chime:6584657002",
+        "anthropic:4422923008",
+        "anthropic:4578778008",
+        "mongodb:3624238",
+        "anthropic:4576162008",
+        "anthropic:4574479008",
+        "doordashusa:3618685",
+        "anthropic:4575120008",
+        "anthropic:4574524008",
+        "anthropic:4570253008",
+        "figma:5235291004",
+        "mongodb:3610116",
+        "anthropic:4445618008",
+        "airbnb:3607874",
+        "doordashusa:3602275",
+        "anthropic:4452879008",
+        "doordashusa:3590740",
+        "anthropic:4564525008",
+        "anthropic:4504838008",
+        "asana:3560453",
+        "anthropic:4401693008",
+        "anthropic:4501744008",
+        "doordashusa:3575590",
+        "doordashusa:3545300",
+        "doordashusa:3545299",
+        "doordashusa:3544891",
+        "doordashusa:3544980",
+        "doordashusa:3524079",
+        "doordashusa:3523354",
+        "doordashusa:3522507",
+        "doordashusa:3522309",
+        "doordashusa:3521889",
+        "doordashusa:3505611",
+        "mongodb:3374882",
+        "anthropic:4522147008",
+        "doordashusa:3575608",
+        "reddit:2974756",
+        "chime:6554209002",
+        "chime:6554163002",
+        "chime:6554096002",
+        "affirm:5892465003",
+        "affirm:5892815003",
+        "affirm:5891644003",
+        "chime:6546484002",
+        "asana:3457075",
+        "anthropic:4553168008",
+        "anthropic:4485484008",
+        "anthropic:4554066008",
+        "anthropic:4553755008",
+        "anthropic:4429370008",
+        "discord:6522187002",
+        "doordashusa:3554395",
+        "anthropic:4550527008",
+        "doordashusa:3552440",
+        "anthropic:4546735008",
+        "mongodb:3523125",
+        "doordashusa:3550137",
+        "anthropic:4513801008",
+        "doordashusa:3536354"
+      ]
+    },
+    {
+      "topic": "Compensation",
+      "finding": "Median USD 402,500 per year. Middle 50% 382,500–445,000.",
+      "confidence": "Medium",
+      "posting_count": 27,
+      "posting_ids": [
+        "anthropic:4282859008",
+        "anthropic:4422111008",
+        "anthropic:4585070008",
+        "anthropic:4422923008",
+        "anthropic:4578778008",
+        "anthropic:4576162008",
+        "anthropic:4574479008",
+        "anthropic:4575120008",
+        "anthropic:4574524008",
+        "anthropic:4570253008",
+        "figma:5235291004",
+        "anthropic:4445618008",
+        "airbnb:3607874",
+        "anthropic:4452879008",
+        "anthropic:4564525008",
+        "anthropic:4504838008",
+        "anthropic:4401693008",
+        "anthropic:4501744008",
+        "anthropic:4522147008",
+        "anthropic:4553168008",
+        "anthropic:4485484008",
+        "anthropic:4554066008",
+        "anthropic:4553755008",
+        "anthropic:4429370008",
+        "anthropic:4550527008",
+        "anthropic:4546735008",
+        "anthropic:4513801008"
+      ]
+    },
+    {
+      "topic": "Skills",
+      "finding": "Machine learning (27), Python (25), Distributed systems (21), AWS (17), Excel (17). Counts are per posting.",
+      "confidence": "Medium",
+      "posting_count": 60,
+      "posting_ids": [
+        "anthropic:4282859008",
+        "anthropic:4422111008",
+        "anthropic:4422923008",
+        "anthropic:4445618008",
+        "anthropic:4485484008",
+        "anthropic:4513801008",
+        "anthropic:4522147008",
+        "anthropic:4546735008",
+        "anthropic:4550527008",
+        "anthropic:4553168008",
+        "anthropic:4553755008",
+        "anthropic:4554066008",
+        "anthropic:4575120008",
+        "anthropic:4578778008",
+        "chime:6546484002",
+        "chime:6554163002",
+        "chime:6554209002",
+        "chime:6588937002",
+        "discord:6522187002",
+        "doordashusa:3505611",
+        "doordashusa:3521889",
+        "doordashusa:3522309",
+        "doordashusa:3522507",
+        "doordashusa:3523354",
+        "doordashusa:3524079",
+        "doordashusa:3536354",
+        "doordashusa:3544891",
+        "doordashusa:3544980",
+        "doordashusa:3545299",
+        "doordashusa:3545300",
+        "doordashusa:3550137",
+        "doordashusa:3552440",
+        "doordashusa:3554395",
+        "doordashusa:3575608",
+        "doordashusa:3602275",
+        "doordashusa:3618685",
+        "doordashusa:3654036",
+        "figma:5199854004",
+        "figma:5234868004",
+        "figma:5235291004",
+        "gusto:3534853",
+        "gusto:3550893",
+        "gusto:3569465",
+        "gusto:3573276",
+        "gusto:3593585",
+        "gusto:3613106",
+        "mongodb:3374882",
+        "mongodb:3523125",
+        "mongodb:3610116",
+        "pinterest:3403235",
+        "pinterest:3487687",
+        "pinterest:3521191",
+        "pinterest:3560623",
+        "pinterest:3561876",
+        "pinterest:3567111",
+        "pinterest:3626063",
+        "pinterest:3650374",
+        "reddit:2974756",
+        "reddit:3663820",
+        "stripe:3532950"
+      ]
+    }
+  ],
+  "recommendations": {
+    "job_title": "Software Engineer",
+    "annual_salary_band": [
+      382500,
+      445000
+    ],
+    "currency": "USD",
+    "lead_skills": [
+      "Machine learning",
+      "Python",
+      "Distributed systems"
+    ]
+  },
+  "hiring_outlook": {
+    "rating": "Hard to fill",
+    "reason": "Many recent ads across several employers indicate strong demand-side pressure."
+  },
+  "run_notes": {
+    "as_of_utc": "2026-12-12",
+    "original_request": {
+      "role": "Software Engineer",
+      "location": "San Francisco, CA",
+      "seniority": "",
+      "work_mode": "",
+      "currency": "USD"
+    },
+    "resolved_request": {
+      "role": "Software Engineer",
+      "location": "San Francisco, CA",
+      "seniority": "",
+      "work_mode": "",
+      "currency": "USD"
+    },
+    "clarification": [],
+    "search_attempts": [
+      {
+        "number": 1,
+        "query": {
+          "titles": [
+            "Software Engineer"
+          ],
+          "days": 90,
+          "limit": 300
+        },
+        "location": "San Francisco, CA",
+        "selected_by": "model",
+        "returned": 93,
+        "cumulative": 93
+      }
+    ],
+    "postings_analysed": 93,
+    "configured_employer_feeds": [
+      "Affirm",
+      "Airbnb",
+      "Anthropic",
+      "Asana",
+      "Chime",
+      "Cloudflare",
+      "Coinbase",
+      "Datadog",
+      "Discord",
+      "DoorDash USA",
+      "Figma",
+      "Gusto",
+      "Instacart",
+      "MongoDB",
+      "Pinterest",
+      "Reddit",
+      "Robinhood",
+      "Stripe"
+    ],
+    "target_reached": true,
+    "result_cap_reached": false,
+    "analysis_batches": {
+      "fallback": 6,
+      "model": 2
+    },
+    "mode": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+    "warnings": [
+      "Skill model fallback used in 6 batch(es)."
+    ],
+    "assumptions": [
+      "Coverage is a selected employer panel. Open jobs and outlook are demand-side indicators.",
+      "Collection uses first publication, then last update. Undated open posts can enter the sample.",
+      "Pay percentiles use ad-level range midpoints in the requested currency. No FX conversions.",
+      "Explicit hourly pay is annualized at 2,080 hours only for full-time metadata.",
+      "Currency, pay period or competing ranges that cannot be attributed are omitted from the benchmark."
+    ]
+  },
+  "evidence": [
+    {
+      "posting_id": "reddit:3663820",
+      "title": "Staff Software Engineer, Ads Privacy",
+      "employer": "Reddit",
+      "location": "San Francisco, CA",
+      "url": "https://job-boards.greenhouse.io/reddit/jobs/8460571",
+      "first_published": "2026-12-09",
+      "updated": "2026-12-09",
+      "pay": null,
+      "annual_midpoint": null,
+      "skills": {
+        "Python": "Python",
+        "SQL": "SQL",
+        "JavaScript": "JavaScript",
+        "Java": "Java",
+        "C++": "C++",
+        "Linux": "Linux",
+        "Distributed systems": "Distributed systems",
+        "Machine learning": "machine learning",
+        "Git": "GIT"
+      }
+    },
+    {
+      "posting_id": "chime:6588937002",
+      "title": "Senior Software Engineer, Developer Foundations",
+      "employer": "Chime",
+      "location": "Chicago, IL, USA; New York, NY, USA; San Francisco, CA, USA",
+      "url": "https://boards.greenhouse.io/chime/jobs/8954542002?gh_jid=8954542002",
+      "first_published": "2026-12-09",
+      "updated": "2026-12-09",
+      "pay": null,
+      "annual_midpoint": null,
+      "skills": {
+        "Python": "Python",
+        "JavaScript": "JavaScript",
+        "TypeScript": "TypeScript",
+        "Go": "Go",
+        "CI/CD": "CI/CD"
+      }
+    },
+    {
+      "posting_id": "pinterest:3626063",
+      "title": "Sr. Software Engineer, Big Data, tvScientific",
+      "employer": "Pinterest",
+      "location": "San Francisco, CA, US; Remote, US",
+      "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8402429",
+      "first_published": "2026-12-08",
+      "updated": "2026-12-08",
+      "pay": null,
+      "annual_midpoint": null,
+      "skills": {
+        "SQL": "SQL",
+        "AWS": "AWS",
+        "Spark": "Spark",
+        "Machine learning": "machine learning"
+      }
+    },
+    {
+      "posting_id": "gusto:3632840",
+      "title": "Staff Software Engineer, Gustie Assist",
+      "employer": "Gusto",
+      "location": "Denver, CO - Hybrid; New York, NY - Hybrid; San Francisco, CA - Hybrid",
+      "url": "https://job-boards.greenhouse.io/gusto/jobs/8417564",
+      "first_published": "2026-12-08",
+      "updated": "2026-12-10",
+      "pay": null,
+      "annual_midpoint": null,
+      "skills": {
+        "JavaScript": "JavaScript",
+        "React": "React"
+      }
+    },
+    {
+      "posting_id": "anthropic:4282859008",
+      "title": "Staff+ Software Engineer, Safeguards Model Releases",
+      "employer": "Anthropic",
+      "location": "New York City, NY; San Francisco, CA; Seattle, WA",
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5505736008",
+      "first_published": "2026-12-08",
+      "updated": "2026-12-10",
+      "pay": {
+        "low": 405000.0,
+        "high": 485000.0,
+        "currency": "USD",
+        "period": "year",
+        "excerpt": "$405,000 — $485,000 USD Logistics Minimum educati"
+      },
+      "annual_midpoint": 445000.0,
+      "skills": {
+        "Machine learning": "ML"
+      }
+    },
+    {
+      "posting_id": "anthropic:4422111008",
+      "title": "Staff+ Software Engineer, Multi-Agent Systems",
+      "employer": "Anthropic",
+      "location": "New York City, NY; San Francisco, CA; Seattle, WA",
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5505465008",
+      "first_published": "2026-12-08",
+      "updated": "2026-12-10",
+      "pay": {
+        "low": 405000.0,
+        "high": 485000.0,
+        "currency": "USD",
+        "period": "year",
+        "excerpt": "$405,000 — $485,000 USD Logistics Minimum educati"
+      },
+      "annual_midpoint": 445000.0,
+      "skills": {
+        "Python": "Python",
+        "TypeScript": "TypeScript",
+        "Go": "Go",
+        "Kubernetes": "Kubernetes",
+        "Linux": "Linux",
+        "Distributed systems": "distributed systems",
+        "Machine learning": "machine learning"
+      }
+    },
+    {
+      "posting_id": "pinterest:3650374",
+      "title": "Software Engineer Intern, AI Enablement (USA)",
+      "employer": "Pinterest",
+      "location": "San Francisco, CA, US; Seattle, WA, US",
+      "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8443043",
+      "first_published": "2026-12-07",
+      "updated": "2026-12-07",
+      "pay": null,
+      "annual_midpoint": null,
+      "skills": {
+        "Python": "Python",
+        "JavaScript": "JavaScript",
+        "TypeScript": "TypeScript",
+        "Go": "Go",
+        "Java": "Java",
+        "C++": "C++"
+      }
+    },
+    {
+      "posting_id": "doordashusa:3654036",
+      "title": "Software Engineer, Compute",
+      "employer": "DoorDash USA",
+      "location": "San Francisco, CA; Seattle, WA",
+      "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8448683",
+      "first_published": "2026-12-05",
+      "updated": "2026-12-05",
+      "pay": null,
+      "annual_midpoint": null,
+      "skills": {
+        "Python": "Python",
+        "Excel": "excel",
+        "Go": "Go",
+        "Kubernetes": "Kubernetes",
+        "AWS": "AWS",
+        "GCP": "GCP",
+        "Linux": "Linux"
+      }
+    },
+    {
+      "posting_id": "anthropic:4585070008",
+      "title": "Security Software Engineer, Claude Code",
+      "employer": "Anthropic",
+      "location": "San Francisco, CA | New York City, NY",
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5501749008",
+      "first_published": "2026-12-04",
+      "updated": "2026-12-10",
+      "pay": {
+        "low": 320000.0,
+        "high": 485000.0,
+        "currency": "USD",
+        "period": "year",
+        "excerpt": "$320,000 — $485,000 USD Logistics Minimum educati"
+      },
+      "annual_midpoint": 402500.0,
+      "skills": {
+        "TypeScript": "TypeScript",
+        "Go": "Go",
+        "C++": "C++",
+        "Linux": "Linux"
+      }
+    },
+    {
+      "posting_id": "chime:6584657002",
+      "title": "Software Engineer, Deposits & Insights",
+      "employer": "Chime",
+      "location": "San Francisco, CA, USA",
+      "url": "https://boards.greenhouse.io/chime/jobs/8944925002?gh_jid=8944925002",
+      "first_published": "2026-12-04",
+      "updated": "2026-12-07",
+      "pay": null,
+      "annual_midpoint": null,
+      "skills": {}
+    },
+    {
+      "posting_id": "gusto:3561827",
+      "title": "Staff Software Engineer, Unified Service Platform",
+      "employer": "Gusto",
+      "location": "Denver, CO - Hybrid; New York, NY - Hybrid; San Francisco, CA - Hybrid",
+      "url": "https://job-boards.greenhouse.io/gusto/jobs/8230900",
+      "first_published": "2026-12-03",
+      "updated": "2026-12-10",
+      "pay": null,
+      "annual_midpoint": null,
+      "skills": {}
+    },
+    {
+      "posting_id": "gusto:3593585",
+      "title": "Staff Software Engineer, Compliance Intelligence",
+      "employer": "Gusto",
+      "location": "New York, NY - Hybrid; San Francisco, CA - Hybrid",
+      "url": "https://job-boards.greenhouse.io/gusto/jobs/8311020",
+      "first_published": "2026-12-02",
+      "updated": "2026-12-10",
+      "pay": null,
+      "annual_midpoint": null,
+      "skills": {
+        "A/B testing": "experimentation",
+        "Machine learning": "ML"
+      }
+    },
+    {
+      "posting_id": "anthropic:4422923008",
+      "title": "Staff+ Software Engineer, Internal Tooling Platform",
+      "employer": "Anthropic",
+      "location": "San Francisco, CA | New York City, NY | Seattle, WA",
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5499334008",
+      "first_published": "2026-12-02",
+      "updated": "2026-12-10",
+      "pay": {
+        "low": 405000.0,
+        "high": 625000.0,
+        "currency": "USD",
+        "period": "year",
+        "excerpt": "$405,000 — $625,000 USD Logistics Minimum educati"
+      },
+      "annual_midpoint": 515000.0,
+      "skills": {
+        "Python": "Strong proficiency in Python, Rust, Go, and/or TypeScript",
+        "Rust": "Strong proficiency in Python, Rust, Go, and/or TypeScript",
+        "Go": "Strong proficiency in Python, Rust, Go, and/or TypeScript",
+        "TypeScript": "Strong proficiency in Python, Rust, Go, and/or TypeScript"
+      }
+    },
+    {
+      "posting_id": "pinterest:3579948",
+      "title": "Staff Software Engineer, Ads Formats ",
+      "employer": "Pinterest",
+      "location": "San Francisco, CA, US; Palo Alto, CA, US",
+      "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8274387",
+      "first_published": "2026-11-30",
+      "updated": "2026-11-30",
+      "pay": null,
+      "annual_midpoint": null,
+      "skills": {
+        "Full-stack": "Minimum of 5 years of experience designing, building, launching and improving full-stack or product engineering solutions",
+        "Product engineering": "Minimum of 5 years of experience designing, building, launching and improving full-stack or product engineering solutions"
+      }
+    },
+    {
+      "posting_id": "pinterest:3567111",
+      "title": "Sr. Staff Software Engineer - Delivery Retrieval Infrastructure",
+      "employer": "Pinterest",
+      "location": "San Francisco, CA, US; Palo Alto, CA, US",
+      "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8244282",
+      "first_published": "2026-11-23",
+      "updated": "2026-11-23",
+      "pay": null,
+      "annual_midpoint": null,
+      "skills": {
+        "Distributed systems": "Minimum of 10 years of relevant industry experience in delivery retrieval, search infrastructure or distributed systems",
+        "Search infrastructure": "Minimum of 10 years of relevant industry experience in delivery retrieval, search infrastructure or distributed systems"
+      }
+    },
+    {
+      "posting_id": "gusto:3623117",
+      "title": "Staff Software Engineer, Agent and Partner Experiences",
+      "employer": "Gusto",
+      "location": "Denver, CO - Hybrid; New York, NY - Hybrid; San Francisco, CA - Hybrid",
+      "url": "https://job-boards.greenhouse.io/gusto/jobs/8394504",
+      "first_published": "2026-11-23",
+      "updated": "2026-12-10",
+      "pay": null,
+      "annual_midpoint": null,
+      "skills": {
+        "APIs": "Design, build, and evolve developer-facing APIs, SDKs, reference implementations, and tooling",
+        "SDKs": "Design, build, and evolve developer-facing APIs, SDKs, reference implementations, and tooling"
+      }
+    },
+    {
+      "posting_id": "anthropic:4578778008",
+      "title": "Software Engineer, Model-to-Product Behavior Engineering",
+      "employer": "Anthropic",
+      "location": "San Francisco, CA",
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5487188008",
+      "first_published": "2026-11-23",
+      "updated": "2026-12-10",
+      "pay": {
+        "low": 320000.0,
+        "high": 485000.0,
+        "currency": "USD",
+        "period": "year",
+        "excerpt": "$320,000 — $485,000 USD Logistics Minimum educati"
+      },
+      "annual_midpoint": 402500.0,
+      "skills": {
+        "Python": "Strong software engineering skills in Python or a similar language",
+        "LLMs": "Hands-on experience designing and building evaluations for LLMs"
+      }
+    },
+    {
+      "posting_id": "gusto:3573276",
+      "title": "Staff Software Engineer, ML Platform",
+      "employer": "Gusto",
+      "location": "Denver, CO - Hybrid; New York, NY - Hybrid; San Francisco, CA - Hybrid",
+      "url": "https://job-boards.greenhouse.io/gusto/jobs/8257983",
+      "first_published": "2026-11-19",
+      "updated": "2026-12-10",
+      "pay": null,
+      "annual_midpoint": null,
+      "skills": {
+        "Machine learning": "As a Staff Machine Learning Platform Engineer, you will work closely with AI/ML engineers",
+        "MLOps": "Build core components of our ML and AI Platform technical roadmap to design and build MLOps solutions"
+      }
+    },
+    {
+      "posting_id": "mongodb:3624238",
+      "title": "Senior Software Engineer, Cloud Payments",
+      "employer": "MongoDB",
+      "location": "Atlanta; Austin; Boston; Chicago; Dallas; Denver; Los Angeles; New York City; Palo Alto; Princeton; San Francisco; Seattle; United States; Washington DC",
+      "url": "https://www.mongodb.com/careers/job/?gh_jid=8397699",
+      "first_published": "2026-11-18",
+      "updated": "2026-12-08",
+      "pay": null,
+      "annual_midpoint": null,
+      "skills": {
+        "Java": "Significant experience designing, building and operating production backend systems in a compiled OOM language, ideally Java or another JVM language",
+        "JVM": "Significant experience designing, building and operating production backend systems in a compiled OOM language, ideally Java or another JVM language"
+      }
+    },
+    {
+      "posting_id": "gusto:3567367",
+      "title": "Staff Software Engineer, Onboarding Platform",
+      "employer": "Gusto",
+      "location": "San Francisco, CA - Hybrid",
+      "url": "https://job-boards.greenhouse.io/gusto/jobs/8244949",
+      "first_published": "2026-11-18",
+      "updated": "2026-12-10",
+      "pay": null,
+      "annual_midpoint": null,
+      "skills": {
+        "Full-stack": "Strong full-stack range",
+        "Ruby on Rails": "We use Ruby on Rails and React/TypeScript"
+      }
+    },
+    {
+      "posting_id": "pinterest:3603646",
+      "title": "Staff Software Engineer, Delivery Infrastructure",
+      "employer": "Pinterest",
+      "location": "San Francisco, CA, US; Palo Alto, CA, US; Seattle, WA, US",
+      "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8336944",
+      "first_published": "2026-11-16",
+      "updated": "2026-12-04",
+      "pay": null,
+      "annual_midpoint": null,
+      "skills": {
+        "Distributed backend systems": "Experience designing and operating production data infrastructure or distributed backend systems"
+      }
+    },
+    {
+      "posting_id": "gusto:3534853",
+      "title": "Staff Product Software Engineer, Consumer Money",
+      "employer": "Gusto",
+      "location": "San Francisco, CA - Hybrid",
+      "url": "https://job-boards.greenhouse.io/gusto/jobs/8168064",
+      "first_published": "2026-11-16",
+      "updated": "2026-12-10",
+      "pay": null,
+      "annual_midpoint": null,
+      "skills": {
+        "Software development": "8+ years of professional software development experience",
+        "Distributed systems": "Proven track record architecting, building, and testing large-scale, resilient distributed systems and software platforms"
+      }
+    },
+    {
+      "posting_id": "anthropic:4576162008",
+      "title": "Staff Software Engineer, Internal Products",
+      "employer": "Anthropic",
+      "location": "Remote-Friendly (Travel-Required) | San Francisco, CA | Seattle, WA | New York City, NY",
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5481096008",
+      "first_published": "2026-11-13",
+      "updated": "2026-12-10",
+      "pay": {
+        "low": 405000.0,
+        "high": 485000.0,
+        "currency": "USD",
+        "period": "year",
+        "excerpt": "$405,000 — $485,000 USD Logistics Minimum educati"
+      },
+      "annual_midpoint": 445000.0,
+      "skills": {
+        "Full-stack": "Experience shipping production software as a backend-leaning full-stack engineer",
+        "LLMs": "Experience building software on LLMs or agents"
+      }
+    },
+    {
+      "posting_id": "anthropic:4574479008",
+      "title": "Staff+ Software Engineer, Consumer",
+      "employer": "Anthropic",
+      "location": "New York City, NY; San Francisco, CA; Seattle, WA",
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5477652008",
+      "first_published": "2026-11-13",
+      "updated": "2026-12-10",
+      "pay": {
+        "low": 320000.0,
+        "high": 405000.0,
+        "currency": "USD",
+        "period": "year",
+        "excerpt": "$320,000 — $405,000 USD Logistics Minimum educati"
+      },
+      "annual_midpoint": 362500.0,
+      "skills": {
+        "React": "Proficiency in React, Next.js, and TypeScript"
+      }
+    },
+    {
+      "posting_id": "doordashusa:3618685",
+      "title": "Senior Software Engineer, ML Serving Platform",
+      "employer": "DoorDash USA",
+      "location": "San Francisco, CA; Sunnyvale, CA; Seattle, WA",
+      "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8384127",
+      "first_published": "2026-11-12",
+      "updated": "2026-12-08",
+      "pay": null,
+      "annual_midpoint": null,
+      "skills": {
+        "Python": "Python",
+        "Excel": "excel",
+        "Go": "Go",
+        "Java": "Java",
+        "C++": "C++",
+        "Kubernetes": "Kubernetes",
+        "Distributed systems": "distributed systems",
+        "Machine learning": "ML"
+      }
+    },
+    {
+      "posting_id": "anthropic:4575120008",
+      "title": "Staff Software Engineer, Support Technology",
+      "employer": "Anthropic",
+      "location": "San Francisco, CA | New York City, NY | Seattle, WA",
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5478876008",
+      "first_published": "2026-11-12",
+      "updated": "2026-12-10",
+      "pay": {
+        "low": 405000.0,
+        "high": 485000.0,
+        "currency": "USD",
+        "period": "year",
+        "excerpt": "$405,000 — $485,000 USD Logistics Minimum educati"
+      },
+      "annual_midpoint": 445000.0,
+      "skills": {
+        "Distributed systems": "distributed systems"
+      }
+    },
+    {
+      "posting_id": "pinterest:3575277",
+      "title": "Staff Software Engineer",
+      "employer": "Pinterest",
+      "location": "San Francisco, CA, US; Los Angeles, CA, US; Seattle, WA, US; New York, NY, US",
+      "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8262940",
+      "first_published": "2026-11-09",
+      "updated": "2026-11-25",
+      "pay": null,
+      "annual_midpoint": null,
+      "skills": {
+        "A/B testing": "experimentation"
+      }
+    },
+    {
+      "posting_id": "gusto:3613106",
+      "title": "Staff Software Engineer,  Financial Data & Payments",
+      "employer": "Gusto",
+      "location": "New York, NY - Hybrid; San Francisco, CA - Hybrid",
+      "url": "https://job-boards.greenhouse.io/gusto/jobs/8360497",
+      "first_published": "2026-11-09",
+      "updated": "2026-12-10",
+      "pay": null,
+      "annual_midpoint": null,
+      "skills": {
+        "TypeScript": "TypeScript",
+        "React": "React",
+        "Distributed systems": "distributed systems"
+      }
+    },
+    {
+      "posting_id": "anthropic:4574524008",
+      "title": "Staff+ Software Engineer, Claude Design",
+      "employer": "Anthropic",
+      "location": "San Francisco, CA | New York City, NY",
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5477746008",
+      "first_published": "2026-11-09",
+      "updated": "2026-12-10",
+      "pay": {
+        "low": 405000.0,
+        "high": 485000.0,
+        "currency": "USD",
+        "period": "year",
+        "excerpt": "$405,000 — $485,000 USD Logistics Minimum educati"
+      },
+      "annual_midpoint": 445000.0,
+      "skills": {}
+    },
+    {
+      "posting_id": "anthropic:4570253008",
+      "title": "Staff+ Software Engineer, STEM",
+      "employer": "Anthropic",
+      "location": "San Francisco, CA | New York City, NY | Seattle, WA",
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5468901008",
+      "first_published": "2026-11-06",
+      "updated": "2026-12-10",
+      "pay": {
+        "low": 405000.0,
+        "high": 485000.0,
+        "currency": "USD",
+        "period": "year",
+        "excerpt": "$405,000 — $485,000 USD Logistics Minimum educati"
+      },
+      "annual_midpoint": 445000.0,
+      "skills": {}
+    },
+    {
+      "posting_id": "figma:5235291004",
+      "title": "Software Engineer - Application Platform",
+      "employer": "Figma",
+      "location": "San Francisco, CA • New York, NY • United States",
+      "url": "https://boards.greenhouse.io/figma/jobs/6242561004?gh_jid=6242561004",
+      "first_published": "2026-11-06",
+      "updated": "2026-11-06",
+      "pay": {
+        "low": 235000.0,
+        "high": 376000.0,
+        "currency": "USD",
+        "period": "year",
+        "excerpt": "$235,000 — $376,000 USD At Figma we celebrate and"
+      },
+      "annual_midpoint": 305500.0,
+      "skills": {
+        "Kubernetes": "Kubernetes",
+        "AWS": "AWS",
+        "Terraform": "Terraform",
+        "Distributed systems": "distributed systems",
+        "REST APIs": "REST APIs",
+        "Figma": "Figma"
+      }
+    },
+    {
+      "posting_id": "mongodb:3610116",
+      "title": "Senior Software Engineer, Database Integration & Observability",
+      "employer": "MongoDB",
+      "location": "Austin; Boston; Chicago; Dallas; New York City; Palo Alto; San Francisco; Seattle; United States",
+      "url": "https://www.mongodb.com/careers/job/?gh_jid=8352433",
+      "first_published": "2026-11-05",
+      "updated": "2026-12-08",
+      "pay": null,
+      "annual_midpoint": null,
+      "skills": {
+        "Python": "Python",
+        "JavaScript": "JavaScript",
+        "C++": "C++",
+        "AWS": "AWS",
+        "Azure": "Azure",
+        "Distributed systems": "distributed systems",
+        "Statistics": "statistics"
+      }
+    },
+    {
+      "posting_id": "figma:5234868004",
+      "title": "PhD Intern, Software Engineer - Interaction Design (2027)",
+      "employer": "Figma",
+      "location": "San Francisco, CA • New York, NY",
+      "url": "https://boards.greenhouse.io/figma/jobs/6241542004?gh_jid=6241542004",
+      "first_published": "2026-11-04",
+      "updated": "2026-11-04",
+      "pay": null,
+      "annual_midpoint": null,
+      "skills": {
+        "Machine learning": "Machine Learning",
+        "Figma": "Figma"
+      }
+    },
+    {
+      "posting_id": "anthropic:4445618008",
+      "title": "Staff+ Software Engineer, Platform Intelligence",
+      "employer": "Anthropic",
+      "location": "San Francisco, CA | New York City, NY",
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5472201008",
+      "first_published": "2026-11-03",
+      "updated": "2026-12-10",
+      "pay": {
+        "low": 405000.0,
+        "high": 485000.0,
+        "currency": "USD",
+        "period": "year",
+        "excerpt": "$405,000 — $485,000 USD Logistics Minimum educati"
+      },
+      "annual_midpoint": 445000.0,
+      "skills": {
+        "AWS": "AWS",
+        "Azure": "Azure",
+        "Distributed systems": "distributed systems"
+      }
+    },
+    {
+      "posting_id": "airbnb:3607874",
+      "title": "Senior Software Engineer, Marketing Technology",
+      "employer": "Airbnb",
+      "location": "San Francisco, CA",
+      "url": "https://careers.airbnb.com/positions/8347087?gh_jid=8347087",
+      "first_published": "2026-11-02",
+      "updated": "2026-12-09",
+      "pay": {
+        "low": 196000.0,
+        "high": 227000.0,
+        "currency": "USD",
+        "period": "year",
+        "excerpt": "$196,000 — $227,000 USD Reasonable Accommodations"
+      },
+      "annual_midpoint": 211500.0,
+      "skills": {
+        "Go": "Go",
+        "Java": "Java",
+        "A/B testing": "experimentation"
+      }
+    },
+    {
+      "posting_id": "pinterest:3487687",
+      "title": "Staff Software Engineer, Service Configuration Deployments",
+      "employer": "Pinterest",
+      "location": "San Francisco, CA, US; Remote, US",
+      "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8046838",
+      "first_published": "2026-10-29",
+      "updated": "2026-11-06",
+      "pay": null,
+      "annual_midpoint": null,
+      "skills": {
+        "CI/CD": "CI/CD",
+        "Machine learning": "ML"
+      }
+    },
+    {
+      "posting_id": "pinterest:3379801",
+      "title": "Principal Software Engineer, ML & Media Infra",
+      "employer": "Pinterest",
+      "location": "Palo Alto, CA; US;  San Francisco, CA, US",
+      "url": "https://www.pinterestcareers.com/jobs/?gh_jid=7685466",
+      "first_published": "2026-10-29",
+      "updated": "2026-11-06",
+      "pay": null,
+      "annual_midpoint": null,
+      "skills": {}
+    },
+    {
+      "posting_id": "doordashusa:3602275",
+      "title": "Staff Software Engineer, Traffic",
+      "employer": "DoorDash USA",
+      "location": "San Francisco, CA; Seattle, WA; New York, NY",
+      "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8333742",
+      "first_published": "2026-10-29",
+      "updated": "2026-12-01",
+      "pay": null,
+      "annual_midpoint": null,
+      "skills": {
+        "Distributed systems": "Design and build large-scale distributed systems that are high RPS and latency sensitive",
+        "Programming Languages": "Experience with Programming Languages like Go, C++, Python or Rust"
+      }
+    },
+    {
+      "posting_id": "anthropic:4452879008",
+      "title": "Staff+ Software Engineer, Enterprise Connectivity",
+      "employer": "Anthropic",
+      "location": "San Francisco, CA | New York City, NY",
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5173120008",
+      "first_published": "2026-10-29",
+      "updated": "2026-12-10",
+      "pay": {
+        "low": 405000.0,
+        "high": 485000.0,
+        "currency": "USD",
+        "period": "year",
+        "excerpt": "$405,000 — $485,000 USD Logistics Minimum educati"
+      },
+      "annual_midpoint": 445000.0,
+      "skills": {
+        "Authorization and Identity": "Are comfortable with authorization and identity (OAuth 2.0, OIDC, SSO)",
+        "Large Platform APIs": "Have built on large platform APIs (Microsoft Graph, Google Workspace or similar)",
+        "Ecosystem Surfaces": "Have built platform or ecosystem surfaces that other teams or developers rely on"
+      }
+    },
+    {
+      "posting_id": "doordashusa:3590740",
+      "title": "Software Engineer, Reliability Platform",
+      "employer": "DoorDash USA",
+      "location": "San Francisco, CA; Sunnyvale, CA; Seattle, WA; New York City, NY",
+      "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8304878",
+      "first_published": "2026-10-21",
+      "updated": "2026-12-08",
+      "pay": null,
+      "annual_midpoint": null,
+      "skills": {
+        "Platform Engineering": "Platform Engineering Mindset: You think in terms of APIs, abstractions, and workflows — you enjoy building systems that other engineers depend on every day",
+        "Backend Development": "Backend Development Skills: You’re fluent in Go (or a similar language)"
+      }
+    },
+    {
+      "posting_id": "anthropic:4564525008",
+      "title": "Staff Software Engineer, Finance Engineering",
+      "employer": "Anthropic",
+      "location": "New York City, NY; San Francisco, CA; Seattle, WA",
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5457716008",
+      "first_published": "2026-10-21",
+      "updated": "2026-12-10",
+      "pay": {
+        "low": 320000.0,
+        "high": 405000.0,
+        "currency": "USD",
+        "period": "year",
+        "excerpt": "$320,000 — $405,000 USD Logistics Minimum educati"
+      },
+      "annual_midpoint": 362500.0,
+      "skills": {
+        "Backend Engineering": "Strong backend engineering in a statically typed language such as Go, Java or Rust, or Python at scale",
+        "Event-Driven Systems": "Experience designing and running high-volume, event-driven systems (publish/subscribe, streaming)",
+        "Relational Data Models": "Experience designing relational data models and writing SQL for complex, versioned data"
+      }
+    },
+    {
+      "posting_id": "stripe:3532950",
+      "title": "Staff Software Engineer, IAM Control Plane",
+      "employer": "Stripe",
+      "location": "San Francisco",
+      "url": "https://stripe.com/jobs/search?gh_jid=8163540",
+      "first_published": "2026-10-20",
+      "updated": "2026-11-19",
+      "pay": null,
+      "annual_midpoint": null,
+      "skills": {
+        "Distributed systems": "A high bar for engineering quality and a passion for building resilient, scalable distributed systems",
+        "Identity and Access Management": "Experience with Identity and Access Management (IAM), authentication, or authorization systems"
+      }
+    },
+    {
+      "posting_id": "anthropic:4504838008",
+      "title": "Staff+ Software Engineer, VectorDB",
+      "employer": "Anthropic",
+      "location": "New York City, NY | Seattle, WA; San Francisco, CA | New York City, NY | Seattle, WA",
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5458044008",
+      "first_published": "2026-10-20",
+      "updated": "2026-12-10",
+      "pay": {
+        "low": 320000.0,
+        "high": 485000.0,
+        "currency": "USD",
+        "period": "year",
+        "excerpt": "$320,000 — $485,000 USD Logistics Minimum educati"
+      },
+      "annual_midpoint": 402500.0,
+      "skills": {
+        "Vector Database": "Direct experience building a vector database or approximate nearest-neighbor search system that ran in production at scale",
+        "Search Relevance": "Experience with search relevance and ranking",
+        "Systems Programming": "Strong systems programming skills in a language such as Rust, C++ or Go"
+      }
+    },
+    {
+      "posting_id": "asana:3560453",
+      "title": "Staff Software Engineer, Real-Time Sync Infrastructure ",
+      "employer": "Asana",
+      "location": "San Francisco",
+      "url": "https://www.asana.com/jobs/apply/8226969?gh_jid=8226969",
+      "first_published": "2026-10-19",
+      "updated": "2026-12-04",
+      "pay": null,
+      "annual_midpoint": null,
+      "skills": {
+        "Distributed Services": "Design, build, and operate highly available distributed services, caching layers, and real-time data pipelines processing millions of events per second",
+        "Query Performance": "Advance query performance, cache invalidation, workload isolation, and resource efficiency"
+      }
+    },
+    {
+      "posting_id": "anthropic:4401693008",
+      "title": "Staff+ Software Engineer, Memory & Search",
+      "employer": "Anthropic",
+      "location": "New York City, NY; New York City, NY | Seattle, WA; Remote-Friendly, United States; San Francisco, CA | New York City, NY | Seattle, WA",
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5456453008",
+      "first_published": "2026-10-19",
+      "updated": "2026-12-10",
+      "pay": {
+        "low": 405000.0,
+        "high": 485000.0,
+        "currency": "USD",
+        "period": "year",
+        "excerpt": "$405,000 — $485,000 USD Logistics Minimum educati"
+      },
+      "annual_midpoint": 445000.0,
+      "skills": {
+        "User-Facing Products": "Experience building and operating user-facing products used by a large number of people",
+        "Memory and Search": "Design, build and ship memory and search experiences in Claude.ai, Cowork and Claude Code"
+      }
+    },
+    {
+      "posting_id": "gusto:3567369",
+      "title": "Staff Software Engineer, Expansion Experiences",
+      "employer": "Gusto",
+      "location": "San Francisco, CA - Hybrid",
+      "url": "https://job-boards.greenhouse.io/gusto/jobs/8244957",
+      "first_published": "2026-10-16",
+      "updated": "2026-12-10",
+      "pay": null,
+      "annual_midpoint": null,
+      "skills": {}
+    },
+    {
+      "posting_id": "anthropic:4501744008",
+      "title": "Staff+ Software Engineer, Enterprise (Full Stack)",
+      "employer": "Anthropic",
+      "location": "San Francisco, CA | New York City, NY",
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5454882008",
+      "first_published": "2026-10-15",
+      "updated": "2026-12-10",
+      "pay": {
+        "low": 405000.0,
+        "high": 485000.0,
+        "currency": "USD",
+        "period": "year",
+        "excerpt": "$405,000 — $485,000 USD Logistics Minimum educati"
+      },
+      "annual_midpoint": 445000.0,
+      "skills": {
+        "Enterprise SaaS": "Have built enterprise SaaS products and understand what IT admins, security reviewers, and procurement teams need to say yes"
+      }
+    },
+    {
+      "posting_id": "doordashusa:3575590",
+      "title": "Software Engineer, ML Infrastructure (MDX)",
+      "employer": "DoorDash USA",
+      "location": "San Francisco, CA; Sunnyvale, CA; Seattle, WA",
+      "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8283735",
+      "first_published": "2026-10-14",
+      "updated": "2026-12-08",
+      "pay": null,
+      "annual_midpoint": null,
+      "skills": {
+        "ML Infrastructure": "Hands-on experience building ML infrastructure in production including feature engineering and feature stores"
+      }
+    },
+    {
+      "posting_id": "doordashusa:3545300",
+      "title": "Senior Software Engineer, Data Engineering",
+      "employer": "DoorDash USA",
+      "location": "San Francisco, CA; Sunnyvale, CA; Seattle, WA",
+      "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8193584",
+      "first_published": "2026-10-13",
+      "updated": "2026-12-08",
+      "pay": null,
+      "annual_midpoint": null,
+      "skills": {
+        "Python": "Python",
+        "SQL": "SQL",
+        "Excel": "excel",
+        "PostgreSQL": "PostgreSQL",
+        "Java": "Java",
+        "AWS": "AWS",
+        "GCP": "GCP",
+        "Tableau": "Tableau",
+        "Looker": "Looker",
+        "Snowflake": "Snowflake",
+        "Spark": "Spark",
+        "Kafka": "Kafka",
+        "Airflow": "Airflow"
+      }
+    },
+    {
+      "posting_id": "doordashusa:3545299",
+      "title": "Senior Software Engineer, Spark Platform",
+      "employer": "DoorDash USA",
+      "location": "San Francisco, CA; Sunnyvale, CA; Seattle, WA; New York City, NY",
+      "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8193574",
+      "first_published": "2026-10-13",
+      "updated": "2026-12-08",
+      "pay": null,
+      "annual_midpoint": null,
+      "skills": {
+        "Python": "Python",
+        "SQL": "SQL",
+        "Excel": "excel",
+        "Go": "Go",
+        "Java": "Java",
+        "Kubernetes": "Kubernetes",
+        "Distributed systems": "distributed systems",
+        "Spark": "Spark",
+        "Machine learning": "ML",
+        "Databricks": "Databricks"
+      }
+    },
+    {
+      "posting_id": "doordashusa:3544891",
+      "title": "Software Engineer, Spark Platform",
+      "employer": "DoorDash USA",
+      "location": "San Francisco, CA; Sunnyvale, CA; Seattle, WA; New York City, NY",
+      "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8192190",
+      "first_published": "2026-10-13",
+      "updated": "2026-12-08",
+      "pay": null,
+      "annual_midpoint": null,
+      "skills": {
+        "Python": "Python",
+        "SQL": "SQL",
+        "Excel": "excel",
+        "Go": "Go",
+        "Java": "Java",
+        "Kubernetes": "Kubernetes",
+        "AWS": "AWS",
+        "Distributed systems": "distributed systems",
+        "Spark": "Spark",
+        "Machine learning": "ML",
+        "Databricks": "Databricks"
+      }
+    },
+    {
+      "posting_id": "doordashusa:3544980",
+      "title": "Software Engineer, Data Engineering",
+      "employer": "DoorDash USA",
+      "location": "San Francisco, CA; Sunnyvale, CA; Seattle, WA",
+      "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8192116",
+      "first_published": "2026-10-13",
+      "updated": "2026-12-08",
+      "pay": null,
+      "annual_midpoint": null,
+      "skills": {
+        "Python": "Python",
+        "SQL": "SQL",
+        "Excel": "excel",
+        "PostgreSQL": "PostgreSQL",
+        "Java": "Java",
+        "AWS": "AWS",
+        "GCP": "GCP",
+        "Tableau": "Tableau",
+        "Looker": "Looker",
+        "Snowflake": "Snowflake",
+        "Spark": "Spark",
+        "Kafka": "Kafka",
+        "Airflow": "Airflow"
+      }
+    },
+    {
+      "posting_id": "doordashusa:3524079",
+      "title": "Senior Software Engineer, Machine Learning",
+      "employer": "DoorDash USA",
+      "location": "San Francisco, CA; New York, NY; Seattle, WA",
+      "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8143205",
+      "first_published": "2026-10-13",
+      "updated": "2026-12-08",
+      "pay": null,
+      "annual_midpoint": null,
+      "skills": {
+        "SQL": "SQL",
+        "Excel": "excel",
+        "Statistics": "statistics",
+        "A/B testing": "experimentation",
+        "Snowflake": "Snowflake",
+        "Spark": "Spark",
+        "Machine learning": "Machine Learning"
+      }
+    },
+    {
+      "posting_id": "doordashusa:3523354",
+      "title": "Software Engineer, iOS",
+      "employer": "DoorDash USA",
+      "location": "Sunnyvale, CA; San Francisco, CA; Seattle, WA; New York, NY",
+      "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8141072",
+      "first_published": "2026-10-13",
+      "updated": "2026-12-08",
+      "pay": null,
+      "annual_midpoint": null,
+      "skills": {
+        "Excel": "excel"
+      }
+    },
+    {
+      "posting_id": "doordashusa:3522507",
+      "title": "Senior Software Engineer, iOS",
+      "employer": "DoorDash USA",
+      "location": "San Francisco, CA ; Sunnyvale, CA",
+      "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8139094",
+      "first_published": "2026-10-13",
+      "updated": "2026-12-08",
+      "pay": null,
+      "annual_midpoint": null,
+      "skills": {
+        "Excel": "excel"
+      }
+    },
+    {
+      "posting_id": "doordashusa:3522309",
+      "title": "Software Engineer, Backend (All Teams)",
+      "employer": "DoorDash USA",
+      "location": "San Francisco, CA; New York City, NY;  Sunnyvale, CA; Seattle, WA",
+      "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8138486",
+      "first_published": "2026-10-13",
+      "updated": "2026-12-08",
+      "pay": null,
+      "annual_midpoint": null,
+      "skills": {
+        "SQL": "SQL",
+        "Excel": "excel",
+        "PostgreSQL": "Postgres",
+        "REST APIs": "REST API"
+      }
+    },
+    {
+      "posting_id": "doordashusa:3521889",
+      "title": "Senior Software Engineer, Backend (All Teams)",
+      "employer": "DoorDash USA",
+      "location": "San Francisco, CA; New York City, NY;  Sunnyvale, CA; Seattle, WA",
+      "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8136498",
+      "first_published": "2026-10-13",
+      "updated": "2026-12-08",
+      "pay": null,
+      "annual_midpoint": null,
+      "skills": {
+        "SQL": "SQL",
+        "Excel": "excel",
+        "PostgreSQL": "Postgres",
+        "REST APIs": "REST API"
+      }
+    },
+    {
+      "posting_id": "doordashusa:3505611",
+      "title": "Staff Software Engineer, Machine Learning",
+      "employer": "DoorDash USA",
+      "location": "San Francisco, CA; New York City, NY;  Sunnyvale, CA; Seattle, WA",
+      "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8092262",
+      "first_published": "2026-10-13",
+      "updated": "2026-12-08",
+      "pay": null,
+      "annual_midpoint": null,
+      "skills": {
+        "SQL": "SQL",
+        "Excel": "excel",
+        "Statistics": "statistics",
+        "A/B testing": "experimentation",
+        "Snowflake": "Snowflake",
+        "Spark": "Spark",
+        "Machine learning": "Machine Learning"
+      }
+    },
+    {
+      "posting_id": "mongodb:3374882",
+      "title": "Senior Software Engineer (SRE), Infrastructure Security",
+      "employer": "MongoDB",
+      "location": "Austin; Boston; Chicago; Dallas; Denver; New York City; San Francisco; Seattle; United States; Washington DC",
+      "url": "https://www.mongodb.com/careers/job/?gh_jid=8274765",
+      "first_published": "2026-10-12",
+      "updated": "2026-12-08",
+      "pay": null,
+      "annual_midpoint": null,
+      "skills": {
+        "Python": "Python",
+        "Go": "Golang",
+        "C++": "C++",
+        "Kubernetes": "Kubernetes",
+        "AWS": "AWS",
+        "Azure": "Azure",
+        "GCP": "GCP",
+        "Terraform": "Terraform",
+        "CI/CD": "CI/CD",
+        "Linux": "Linux",
+        "Distributed systems": "distributed systems"
+      }
+    },
+    {
+      "posting_id": "anthropic:4522147008",
+      "title": "Staff+ Fullstack Software Engineer, Safeguards Engineering",
+      "employer": "Anthropic",
+      "location": "San Francisco, CA | New York City, NY",
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5369710008",
+      "first_published": "2026-10-09",
+      "updated": "2026-12-10",
+      "pay": {
+        "low": 405000.0,
+        "high": 485000.0,
+        "currency": "USD",
+        "period": "year",
+        "excerpt": "$405,000 — $485,000 USD Logistics Minimum educati"
+      },
+      "annual_midpoint": 445000.0,
+      "skills": {
+        "Python": "Python",
+        "TypeScript": "TypeScript",
+        "React": "React",
+        "Machine learning": "ML"
+      }
+    },
+    {
+      "posting_id": "doordashusa:3575608",
+      "title": "Software Engineer, Intern - Labs (Summer 2027)",
+      "employer": "DoorDash USA",
+      "location": " San Francisco, CA; Sunnyvale, CA",
+      "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8263774",
+      "first_published": "2026-10-08",
+      "updated": "2026-12-08",
+      "pay": null,
+      "annual_midpoint": null,
+      "skills": {
+        "Python": "Python",
+        "SQL": "SQL",
+        "Excel": "excel",
+        "Java": "Java",
+        "AWS": "AWS",
+        "CI/CD": "continuous integration",
+        "Machine learning": "machine learning"
+      }
+    },
+    {
+      "posting_id": "reddit:2974756",
+      "title": "Senior iOS Software Engineer, Consumer Engineering",
+      "employer": "Reddit",
+      "location": "San Francisco, CA",
+      "url": "https://job-boards.greenhouse.io/reddit/jobs/8263374",
+      "first_published": "2026-10-07",
+      "updated": "2026-12-02",
+      "pay": null,
+      "annual_midpoint": null,
+      "skills": {
+        "Distributed systems": "distributed systems",
+        "A/B testing": "experimentation",
+        "Machine learning": "ML"
+      }
+    },
+    {
+      "posting_id": "chime:6554209002",
+      "title": "Senior Staff / Staff Software Engineer, Trust & Safety",
+      "employer": "Chime",
+      "location": "Chicago, IL, USA; San Francisco, CA, USA",
+      "url": "https://boards.greenhouse.io/chime/jobs/8875914002?gh_jid=8875914002",
+      "first_published": "2026-10-07",
+      "updated": "2026-11-30",
+      "pay": null,
+      "annual_midpoint": null,
+      "skills": {
+        "Distributed systems": "distributed systems"
+      }
+    },
+    {
+      "posting_id": "chime:6554163002",
+      "title": "Senior Software Engineer, Trust & Safety",
+      "employer": "Chime",
+      "location": "Chicago, IL, USA; San Francisco, CA, USA",
+      "url": "https://boards.greenhouse.io/chime/jobs/8875820002?gh_jid=8875820002",
+      "first_published": "2026-10-07",
+      "updated": "2026-11-30",
+      "pay": null,
+      "annual_midpoint": null,
+      "skills": {
+        "A/B testing": "experimentation",
+        "Machine learning": "ML"
+      }
+    },
+    {
+      "posting_id": "chime:6554096002",
+      "title": "Software Engineer, Trust & Safety",
+      "employer": "Chime",
+      "location": "Chicago, IL, USA; San Francisco, CA, USA",
+      "url": "https://boards.greenhouse.io/chime/jobs/8875663002?gh_jid=8875663002",
+      "first_published": "2026-10-07",
+      "updated": "2026-11-30",
+      "pay": null,
+      "annual_midpoint": null,
+      "skills": {}
+    },
+    {
+      "posting_id": "pinterest:3521191",
+      "title": "Staff Software Engineer, App Promotion ",
+      "employer": "Pinterest",
+      "location": "San Francisco, CA, US; Seattle, WA, US; Remote, CA, WA, US",
+      "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8131793",
+      "first_published": "2026-10-06",
+      "updated": "2026-11-25",
+      "pay": null,
+      "annual_midpoint": null,
+      "skills": {
+        "A/B testing": "experimentation",
+        "Machine learning": "ML"
+      }
+    },
+    {
+      "posting_id": "gusto:3569465",
+      "title": "Staff Software Engineer, Cloud Infrastructure",
+      "employer": "Gusto",
+      "location": "Denver, CO - Hybrid; New York, NY - Hybrid; San Francisco, CA - Hybrid",
+      "url": "https://job-boards.greenhouse.io/gusto/jobs/8250243",
+      "first_published": "2026-10-06",
+      "updated": "2026-12-10",
+      "pay": null,
+      "annual_midpoint": null,
+      "skills": {
+        "AWS": "AWS",
+        "Terraform": "Terraform"
+      }
+    },
+    {
+      "posting_id": "affirm:5892465003",
+      "title": "Software Engineer, Early Career (SF)",
+      "employer": "Affirm",
+      "location": "San Francisco, California, United States",
+      "url": "https://job-boards.greenhouse.io/affirm/jobs/8010617003",
+      "first_published": "2026-10-06",
+      "updated": "2026-12-09",
+      "pay": null,
+      "annual_midpoint": null,
+      "skills": {}
+    },
+    {
+      "posting_id": "pinterest:3561876",
+      "title": "Sr Software Engineer, EPD Ads",
+      "employer": "Pinterest",
+      "location": "San Francisco, CA; Palo Alto, CA; Seattle, WA; New York, NY; Remote, US",
+      "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8231071",
+      "first_published": "2026-10-05",
+      "updated": "2026-11-06",
+      "pay": null,
+      "annual_midpoint": null,
+      "skills": {
+        "JavaScript": "Javascript",
+        "React": "React",
+        "Machine learning": "machine learning"
+      }
+    },
+    {
+      "posting_id": "pinterest:3560623",
+      "title": "Software Engineer II, EPD Ads",
+      "employer": "Pinterest",
+      "location": "San Francisco, CA; Palo Alto, CA; Seattle, WA; New York, NY; Remote, US",
+      "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8227344",
+      "first_published": "2026-10-05",
+      "updated": "2026-11-06",
+      "pay": null,
+      "annual_midpoint": null,
+      "skills": {
+        "JavaScript": "Javascript",
+        "React": "React",
+        "Machine learning": "machine learning"
+      }
+    },
+    {
+      "posting_id": "pinterest:3403235",
+      "title": "Sr. Staff Software Engineer, Notifications & Growth Platform ",
+      "employer": "Pinterest",
+      "location": "San Francisco, CA, US; Remote, US",
+      "url": "https://www.pinterestcareers.com/jobs/?gh_jid=7770946",
+      "first_published": "2026-10-05",
+      "updated": "2026-11-06",
+      "pay": null,
+      "annual_midpoint": null,
+      "skills": {
+        "Machine learning": "ML"
+      }
+    },
+    {
+      "posting_id": "affirm:5892815003",
+      "title": "Software Engineer Intern (Summer 2027), Early Career",
+      "employer": "Affirm",
+      "location": "San Francisco, California, United States",
+      "url": "https://job-boards.greenhouse.io/affirm/jobs/8011590003",
+      "first_published": "2026-10-02",
+      "updated": "2026-12-02",
+      "pay": null,
+      "annual_midpoint": null,
+      "skills": {}
+    },
+    {
+      "posting_id": "affirm:5891644003",
+      "title": "Software Engineer Intern - Machine Learning (Summer 2027), Early Career",
+      "employer": "Affirm",
+      "location": "San Francisco, California, United States",
+      "url": "https://job-boards.greenhouse.io/affirm/jobs/8008645003",
+      "first_published": "2026-10-02",
+      "updated": "2026-12-02",
+      "pay": null,
+      "annual_midpoint": null,
+      "skills": {}
+    },
+    {
+      "posting_id": "chime:6546484002",
+      "title": "Software Engineer, Infrastructure Platform ",
+      "employer": "Chime",
+      "location": "Chicago, IL, USA; New York, NY, USA; San Francisco, CA, USA",
+      "url": "https://boards.greenhouse.io/chime/jobs/8859182002?gh_jid=8859182002",
+      "first_published": "2026-10-02",
+      "updated": "2026-12-08",
+      "pay": null,
+      "annual_midpoint": null,
+      "skills": {
+        "SQL": "SQL",
+        "Go": "Go",
+        "Kubernetes": "Kubernetes",
+        "AWS": "AWS",
+        "Terraform": "Terraform",
+        "CI/CD": "CI/CD"
+      }
+    },
+    {
+      "posting_id": "gusto:3551154",
+      "title": "Staff Software Engineer, Retirement Financial Platform",
+      "employer": "Gusto",
+      "location": "Boston, MA - Remote; Denver, CO - Hybrid; Los Angeles, CA - Remote; New York, NY - Hybrid; San Diego, CA - Remote; San Francisco, CA - Hybrid; Seattle, WA - Remote; Washington, DC - Remote",
+      "url": "https://job-boards.greenhouse.io/gusto/jobs/8205075",
+      "first_published": "2026-10-01",
+      "updated": "2026-12-10",
+      "pay": null,
+      "annual_midpoint": null,
+      "skills": {
+        "A/B testing": "experimentation"
+      }
+    },
+    {
+      "posting_id": "asana:3457075",
+      "title": "Software Engineer, Real-Time Sync Infrastructure",
+      "employer": "Asana",
+      "location": "San Francisco",
+      "url": "https://www.asana.com/jobs/apply/7962412?gh_jid=7962412",
+      "first_published": "2026-09-30",
+      "updated": "2026-12-04",
+      "pay": null,
+      "annual_midpoint": null,
+      "skills": {}
+    },
+    {
+      "posting_id": "anthropic:4553168008",
+      "title": "Staff / Senior Software Engineer, Security Fusion Platform",
+      "employer": "Anthropic",
+      "location": "San Francisco, CA | New York City, NY | Seattle, WA",
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5434559008",
+      "first_published": "2026-09-29",
+      "updated": "2026-12-10",
+      "pay": {
+        "low": 320000.0,
+        "high": 405000.0,
+        "currency": "USD",
+        "period": "year",
+        "excerpt": "$320,000 — $405,000 USD Logistics Minimum educati"
+      },
+      "annual_midpoint": 362500.0,
+      "skills": {
+        "Python": "Python",
+        "Go": "Go",
+        "Kafka": "Kafka",
+        "Machine learning": "ML"
+      }
+    },
+    {
+      "posting_id": "anthropic:4485484008",
+      "title": "Staff + Sr. Software Engineer, Scaling",
+      "employer": "Anthropic",
+      "location": "New York City, NY; San Francisco, CA; Seattle, WA",
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5436703008",
+      "first_published": "2026-09-28",
+      "updated": "2026-12-10",
+      "pay": {
+        "low": 320000.0,
+        "high": 485000.0,
+        "currency": "USD",
+        "period": "year",
+        "excerpt": "$320,000 — $485,000 USD Logistics Minimum educati"
+      },
+      "annual_midpoint": 402500.0,
+      "skills": {
+        "Python": "Python",
+        "Kubernetes": "Kubernetes",
+        "AWS": "AWS",
+        "Azure": "Azure",
+        "GCP": "GCP",
+        "Distributed systems": "distributed systems",
+        "Machine learning": "machine learning"
+      }
+    },
+    {
+      "posting_id": "anthropic:4554066008",
+      "title": "Staff+ Software Engineer, Account Abuse (Machine Learning)",
+      "employer": "Anthropic",
+      "location": "San Francisco, CA | New York City, NY",
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5436293008",
+      "first_published": "2026-09-28",
+      "updated": "2026-12-10",
+      "pay": {
+        "low": 320000.0,
+        "high": 485000.0,
+        "currency": "USD",
+        "period": "year",
+        "excerpt": "$320,000 — $485,000 USD Logistics Minimum educati"
+      },
+      "annual_midpoint": 402500.0,
+      "skills": {
+        "Python": "Python",
+        "SQL": "SQL",
+        "Spark": "Spark",
+        "Kafka": "Kafka",
+        "Airflow": "Airflow",
+        "Machine learning": "machine learning"
+      }
+    },
+    {
+      "posting_id": "anthropic:4553755008",
+      "title": "Senior+ Software Engineer, Legal Tech",
+      "employer": "Anthropic",
+      "location": "Remote-Friendly (Travel-Required) | San Francisco, CA | Seattle, WA | New York City, NY",
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5435665008",
+      "first_published": "2026-09-28",
+      "updated": "2026-12-10",
+      "pay": {
+        "low": 320000.0,
+        "high": 485000.0,
+        "currency": "USD",
+        "period": "year",
+        "excerpt": "$320,000 — $485,000 USD Logistics Minimum educati"
+      },
+      "annual_midpoint": 402500.0,
+      "skills": {
+        "AWS": "AWS",
+        "GCP": "GCP"
+      }
+    },
+    {
+      "posting_id": "gusto:3552644",
+      "title": "Staff Software Engineer, Solo",
+      "employer": "Gusto",
+      "location": "San Francisco, CA - Hybrid",
+      "url": "https://job-boards.greenhouse.io/gusto/jobs/8208422",
+      "first_published": "2026-09-25",
+      "updated": "2026-12-10",
+      "pay": null,
+      "annual_midpoint": null,
+      "skills": {
+        "TypeScript": "TypeScript",
+        "React": "React"
+      }
+    },
+    {
+      "posting_id": "gusto:3550893",
+      "title": "Staff Software Engineer, Invoicing and Billing ",
+      "employer": "Gusto",
+      "location": "San Francisco, CA - Hybrid",
+      "url": "https://job-boards.greenhouse.io/gusto/jobs/8204403",
+      "first_published": "2026-09-25",
+      "updated": "2026-12-10",
+      "pay": null,
+      "annual_midpoint": null,
+      "skills": {
+        "JavaScript": "Javascript",
+        "React": "React",
+        "Distributed systems": "distributed systems",
+        "A/B testing": "experimentation"
+      }
+    },
+    {
+      "posting_id": "anthropic:4429370008",
+      "title": "Staff+ Software Engineer, Access Programs",
+      "employer": "Anthropic",
+      "location": "San Francisco, CA | New York City, NY | Seattle, WA",
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5433814008",
+      "first_published": "2026-09-24",
+      "updated": "2026-12-10",
+      "pay": {
+        "low": 320000.0,
+        "high": 485000.0,
+        "currency": "USD",
+        "period": "year",
+        "excerpt": "$320,000 — $485,000 USD Logistics Minimum educati"
+      },
+      "annual_midpoint": 402500.0,
+      "skills": {}
+    },
+    {
+      "posting_id": "discord:6522187002",
+      "title": "Staff Software Engineer, Machine Learning (Consumer Revenue)",
+      "employer": "Discord",
+      "location": "San Francisco Bay Area",
+      "url": "https://job-boards.greenhouse.io/discord/jobs/8802354002",
+      "first_published": "2026-09-21",
+      "updated": "2026-12-08",
+      "pay": null,
+      "annual_midpoint": null,
+      "skills": {
+        "Python": "Python",
+        "Spark": "Spark",
+        "Machine learning": "Machine Learning"
+      }
+    },
+    {
+      "posting_id": "doordashusa:3554395",
+      "title": "Software Engineer, Visualization Tools | DoorDash Labs ",
+      "employer": "DoorDash USA",
+      "location": "San Francisco, CA; Seattle, WA; New York, NY",
+      "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8212984",
+      "first_published": "2026-09-18",
+      "updated": "2026-12-01",
+      "pay": null,
+      "annual_midpoint": null,
+      "skills": {
+        "Excel": "Excel",
+        "JavaScript": "js",
+        "TypeScript": "Typescript",
+        "React": "React",
+        "C++": "C++",
+        "Kubernetes": "Kubernetes",
+        "Docker": "Docker",
+        "AWS": "AWS"
+      }
+    },
+    {
+      "posting_id": "anthropic:4550527008",
+      "title": "Staff+ Software Engineer, Storage + Transfer",
+      "employer": "Anthropic",
+      "location": "San Francisco, CA | New York City, NY",
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5428950008",
+      "first_published": "2026-09-18",
+      "updated": "2026-12-10",
+      "pay": {
+        "low": 320000.0,
+        "high": 405000.0,
+        "currency": "USD",
+        "period": "year",
+        "excerpt": "$320,000 — $405,000 USD Logistics Minimum educati"
+      },
+      "annual_midpoint": 362500.0,
+      "skills": {
+        "Go": "Go",
+        "Java": "Java",
+        "C++": "C++",
+        "Machine learning": "ML"
+      }
+    },
+    {
+      "posting_id": "doordashusa:3552440",
+      "title": "Software Engineer, Full Stack - Developer Insights",
+      "employer": "DoorDash USA",
+      "location": "San Francisco, CA; New York, NY; Los Angeles, CA; Seattle, WA",
+      "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8207877",
+      "first_published": "2026-09-16",
+      "updated": "2026-12-12",
+      "pay": null,
+      "annual_midpoint": null,
+      "skills": {
+        "Python": "Python",
+        "Excel": "excel",
+        "TypeScript": "Typescript",
+        "React": "React",
+        "Go": "Go",
+        "Java": "Java"
+      }
+    },
+    {
+      "posting_id": "anthropic:4546735008",
+      "title": "Software Engineer, Tokens and Prompt Structures",
+      "employer": "Anthropic",
+      "location": "San Francisco, CA | New York City, NY",
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5421263008",
+      "first_published": "2026-09-16",
+      "updated": "2026-12-10",
+      "pay": {
+        "low": 320000.0,
+        "high": 405000.0,
+        "currency": "USD",
+        "period": "year",
+        "excerpt": "$320,000 — $405,000 USD Logistics Minimum educati"
+      },
+      "annual_midpoint": 362500.0,
+      "skills": {
+        "Python": "Python",
+        "Machine learning": "ML"
+      }
+    },
+    {
+      "posting_id": "mongodb:3523125",
+      "title": "Senior Software Engineer, Identity & Access Management (FedRamp)",
+      "employer": "MongoDB",
+      "location": "Austin; Boston; Chicago; New York City; Palo Alto; Philadelphia; San Francisco",
+      "url": "https://www.mongodb.com/careers/job/?gh_jid=8140620",
+      "first_published": "2026-09-15",
+      "updated": "2026-12-08",
+      "pay": null,
+      "annual_midpoint": null,
+      "skills": {
+        "JavaScript": "JavaScript",
+        "TypeScript": "TypeScript",
+        "React": "React",
+        "Go": "Go",
+        "Java": "Java",
+        "C++": "C++",
+        "AWS": "AWS",
+        "Azure": "Azure"
+      }
+    },
+    {
+      "posting_id": "doordashusa:3550137",
+      "title": "Software Engineer, Code Quality",
+      "employer": "DoorDash USA",
+      "location": "San Francisco, CA; Seattle, WA; New York, NY; Los Angeles, CA",
+      "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8202736",
+      "first_published": "2026-09-15",
+      "updated": "2026-12-08",
+      "pay": null,
+      "annual_midpoint": null,
+      "skills": {
+        "Excel": "excel",
+        "CI/CD": "CI/CD"
+      }
+    },
+    {
+      "posting_id": "anthropic:4513801008",
+      "title": "Staff+ Software Engineer, Distributed Systems ",
+      "employer": "Anthropic",
+      "location": "New York City, NY; San Francisco, CA",
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5424404008",
+      "first_published": "2026-09-15",
+      "updated": "2026-12-10",
+      "pay": {
+        "low": 320000.0,
+        "high": 485000.0,
+        "currency": "USD",
+        "period": "year",
+        "excerpt": "$320,000 — $485,000 USD Logistics Minimum educati"
+      },
+      "annual_midpoint": 402500.0,
+      "skills": {
+        "Python": "Python",
+        "Distributed systems": "Distributed Systems"
+      }
+    },
+    {
+      "posting_id": "doordashusa:3536354",
+      "title": "Software Engineer, Intern (Summer 2027) - US",
+      "employer": "DoorDash USA",
+      "location": "New York, NY; San Francisco, CA; Sunnyvale, CA; Los Angeles, CA; Seattle, WA",
+      "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8171041",
+      "first_published": "2026-09-14",
+      "updated": "2026-12-08",
+      "pay": null,
+      "annual_midpoint": null,
+      "skills": {
+        "Python": "Python",
+        "SQL": "SQL",
+        "Excel": "excel",
+        "Java": "Java",
+        "AWS": "AWS",
+        "CI/CD": "continuous integration"
+      }
+    },
+    {
+      "posting_id": "figma:5199854004",
+      "title": "Software Engineer Intern (Summer 2027)",
+      "employer": "Figma",
+      "location": "San Francisco, CA • New York, NY",
+      "url": "https://boards.greenhouse.io/figma/jobs/6143238004?gh_jid=6143238004",
+      "first_published": "2026-09-14",
+      "updated": "2026-10-27",
+      "pay": null,
+      "annual_midpoint": null,
+      "skills": {
+        "Python": "Python",
+        "JavaScript": "JavaScript",
+        "Java": "Java",
+        "C++": "C++",
+        "Distributed systems": "distributed systems",
+        "Figma": "Figma"
+      }
+    }
+  ]
+}

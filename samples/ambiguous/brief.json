@@ -1,0 +1,268 @@
+{
+  "summary": "The selected employer feeds contained 5 matching open ads for Software Engineer in Austin, TX within a 240-day collection window. 1 were first published in the last 30 days, with publication dates available for 5. 0 postings had comparable USD annual pay.",
+  "insights": [
+    {
+      "topic": "Demand and volume",
+      "finding": "5 unique jobs. Leading employers: MongoDB (5).",
+      "confidence": "Low",
+      "posting_count": 5,
+      "posting_ids": [
+        "mongodb:3624238",
+        "mongodb:3610116",
+        "mongodb:3374882",
+        "mongodb:3523125",
+        "mongodb:3425622"
+      ]
+    },
+    {
+      "topic": "Recency",
+      "finding": "1 of 5 dated postings were first published in the last 30 days.",
+      "confidence": "Low",
+      "posting_count": 5,
+      "posting_ids": [
+        "mongodb:3624238",
+        "mongodb:3610116",
+        "mongodb:3374882",
+        "mongodb:3523125",
+        "mongodb:3425622"
+      ]
+    },
+    {
+      "topic": "Pay disclosure",
+      "finding": "5/5 detected disclosures (100%).",
+      "confidence": "Low",
+      "posting_count": 5,
+      "posting_ids": [
+        "mongodb:3624238",
+        "mongodb:3610116",
+        "mongodb:3374882",
+        "mongodb:3523125",
+        "mongodb:3425622"
+      ]
+    },
+    {
+      "topic": "Compensation",
+      "finding": "Too few comparable pay disclosures for a reliable median or salary band (minimum 3).",
+      "confidence": "Low",
+      "posting_count": 0,
+      "posting_ids": []
+    },
+    {
+      "topic": "Skills",
+      "finding": "C++ (2), Java (2), Go (Golang) (1), JavaScript (1), JVM ecosystem (1). Counts are per posting.",
+      "confidence": "Low",
+      "posting_count": 5,
+      "posting_ids": [
+        "mongodb:3374882",
+        "mongodb:3425622",
+        "mongodb:3523125",
+        "mongodb:3610116",
+        "mongodb:3624238"
+      ]
+    }
+  ],
+  "recommendations": {
+    "job_title": "Software Engineer",
+    "annual_salary_band": null,
+    "currency": "USD",
+    "lead_skills": [
+      "C++",
+      "Java",
+      "Go (Golang)"
+    ]
+  },
+  "hiring_outlook": {
+    "rating": "Competitive",
+    "reason": "The sample lacks enough evidence for a stronger demand-side call."
+  },
+  "run_notes": {
+    "as_of_utc": "2026-12-12",
+    "original_request": {
+      "role": "Engineer",
+      "location": "Texas",
+      "seniority": "",
+      "work_mode": "",
+      "currency": "USD"
+    },
+    "resolved_request": {
+      "role": "Software Engineer",
+      "location": "Austin, TX",
+      "seniority": "",
+      "work_mode": "",
+      "currency": "USD"
+    },
+    "clarification": [
+      {
+        "field": "role",
+        "question": "Which specific job title should I benchmark (e.g. software engineer)?",
+        "answer": "not sure"
+      },
+      {
+        "field": "location",
+        "question": "Which city and state or country should I use for 'Texas'? To confirm a broad region, add '(entire region)'.",
+        "answer": "Austin, TX"
+      },
+      {
+        "field": "role",
+        "question": "Which specific job title should I benchmark (e.g. software engineer)?",
+        "answer": "Software Engineer"
+      }
+    ],
+    "search_attempts": [
+      {
+        "number": 1,
+        "query": {
+          "titles": [
+            "Software Engineer"
+          ],
+          "days": 90,
+          "limit": 300
+        },
+        "location": "Austin, TX",
+        "selected_by": "model",
+        "returned": 4,
+        "cumulative": 4
+      },
+      {
+        "number": 2,
+        "query": {
+          "titles": [
+            "Software Engineer"
+          ],
+          "days": 150,
+          "limit": 300
+        },
+        "location": "Austin, TX",
+        "selected_by": "model",
+        "returned": 5,
+        "cumulative": 5
+      },
+      {
+        "number": 3,
+        "query": {
+          "titles": [
+            "Software Engineer"
+          ],
+          "days": 240,
+          "limit": 300
+        },
+        "location": "Austin, TX",
+        "selected_by": "model",
+        "returned": 5,
+        "cumulative": 5
+      }
+    ],
+    "postings_analysed": 5,
+    "configured_employer_feeds": [
+      "Affirm",
+      "Airbnb",
+      "Anthropic",
+      "Asana",
+      "Chime",
+      "Cloudflare",
+      "Coinbase",
+      "Datadog",
+      "Discord",
+      "DoorDash USA",
+      "Figma",
+      "Gusto",
+      "Instacart",
+      "MongoDB",
+      "Pinterest",
+      "Reddit",
+      "Robinhood",
+      "Stripe"
+    ],
+    "target_reached": false,
+    "result_cap_reached": false,
+    "analysis_batches": {
+      "model": 1
+    },
+    "mode": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+    "warnings": [
+      "Final count 5 was below the target of 24."
+    ],
+    "assumptions": [
+      "Coverage is a selected employer panel. Open jobs and outlook are demand-side indicators.",
+      "Collection uses first publication, then last update. Undated open posts can enter the sample.",
+      "Pay percentiles use ad-level range midpoints in the requested currency. No FX conversions.",
+      "Explicit hourly pay is annualized at 2,080 hours only for full-time metadata.",
+      "Currency, pay period or competing ranges that cannot be attributed are omitted from the benchmark."
+    ]
+  },
+  "evidence": [
+    {
+      "posting_id": "mongodb:3624238",
+      "title": "Senior Software Engineer, Cloud Payments",
+      "employer": "MongoDB",
+      "location": "Atlanta; Austin; Boston; Chicago; Dallas; Denver; Los Angeles; New York City; Palo Alto; Princeton; San Francisco; Seattle; United States; Washington DC",
+      "url": "https://www.mongodb.com/careers/job/?gh_jid=8397699",
+      "first_published": "2026-11-18",
+      "updated": "2026-12-08",
+      "pay": null,
+      "annual_midpoint": null,
+      "skills": {
+        "Java": "ideally Java or another JVM language",
+        "JVM ecosystem": "You’ll work primarily in the JVM ecosystem, including Java"
+      }
+    },
+    {
+      "posting_id": "mongodb:3610116",
+      "title": "Senior Software Engineer, Database Integration & Observability",
+      "employer": "MongoDB",
+      "location": "Austin; Boston; Chicago; Dallas; New York City; Palo Alto; San Francisco; Seattle; United States",
+      "url": "https://www.mongodb.com/careers/job/?gh_jid=8352433",
+      "first_published": "2026-11-05",
+      "updated": "2026-12-08",
+      "pay": null,
+      "annual_midpoint": null,
+      "skills": {
+        "C++": "Our core services are built primarily in modern C++",
+        "Rust": "large backend/compiled codebases, such as Rust or C/C++",
+        "JavaScript": "Our testing and automation infrastructure utilizes JavaScript and Python"
+      }
+    },
+    {
+      "posting_id": "mongodb:3374882",
+      "title": "Senior Software Engineer (SRE), Infrastructure Security",
+      "employer": "MongoDB",
+      "location": "Austin; Boston; Chicago; Dallas; Denver; New York City; San Francisco; Seattle; United States; Washington DC",
+      "url": "https://www.mongodb.com/careers/job/?gh_jid=8274765",
+      "first_published": "2026-10-12",
+      "updated": "2026-12-08",
+      "pay": null,
+      "annual_midpoint": null,
+      "skills": {
+        "Go (Golang)": "Strong coding skills in Go (Golang), Python, C, C++, or Rust"
+      }
+    },
+    {
+      "posting_id": "mongodb:3523125",
+      "title": "Senior Software Engineer, Identity & Access Management (FedRamp)",
+      "employer": "MongoDB",
+      "location": "Austin; Boston; Chicago; New York City; Palo Alto; Philadelphia; San Francisco",
+      "url": "https://www.mongodb.com/careers/job/?gh_jid=8140620",
+      "first_published": "2026-09-15",
+      "updated": "2026-12-08",
+      "pay": null,
+      "annual_midpoint": null,
+      "skills": {
+        "Java": "Proficient in a modern compiled programming language (Java, Go, C#, C++, etc.)"
+      }
+    },
+    {
+      "posting_id": "mongodb:3425622",
+      "title": "Senior Software Engineer, Query Optimization",
+      "employer": "MongoDB",
+      "location": "Austin; New York City; United States",
+      "url": "https://www.mongodb.com/careers/job/?gh_jid=7870876",
+      "first_published": "2026-08-07",
+      "updated": "2026-12-12",
+      "pay": null,
+      "annual_midpoint": null,
+      "skills": {
+        "C++": "Experience with large code bases written in C++ or another systems programming language"
+      }
+    }
+  ]
+}

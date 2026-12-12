@@ -1,0 +1,46 @@
+{
+  "request": {
+    "role": "Engineer",
+    "location": "Texas",
+    "seniority": "",
+    "work_mode": "",
+    "currency": "USD"
+  },
+  "interruptions": [
+    {
+      "prompt": {
+        "kind": "clarification",
+        "questions": [
+          {
+            "field": "role",
+            "text": "Which specific job title should I benchmark (e.g. software engineer)?"
+          },
+          {
+            "field": "location",
+            "text": "Which city and state or country should I use for 'Texas'? To confirm a broad region, add '(entire region)'."
+          }
+        ]
+      },
+      "answers": {
+        "role": "not sure",
+        "location": "Austin, TX"
+      }
+    },
+    {
+      "prompt": {
+        "kind": "clarification",
+        "questions": [
+          {
+            "field": "role",
+            "text": "Which specific job title should I benchmark (e.g. software engineer)?"
+          }
+        ]
+      },
+      "answers": {
+        "role": "Software Engineer"
+      }
+    }
+  ],
+  "model_mode": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+  "date": "2026-12-12"
+}

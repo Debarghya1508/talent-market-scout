@@ -1,0 +1,12 @@
+{
+  "request": {
+    "role": "Software Engineer",
+    "location": "San Francisco, CA",
+    "seniority": "",
+    "work_mode": "",
+    "currency": "USD"
+  },
+  "interruptions": [],
+  "model_mode": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+  "date": "2026-12-12"
+}

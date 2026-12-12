@@ -43,6 +43,15 @@ flowchart LR
 
 LangChain binds `search_jobs` to the model. The graph validates its proposed title variants, window, and limit before executing the tool. The geography and optional constraints stay fixed during broadening. Search uses the [Greenhouse Job Board API](https://docs.greenhouse.io/job-board.html) across a configured panel of 18 employers and deduplicates their active listings by board and internal job ID. Independent batch workers check model skill quotes against the corresponding posting description. Pydantic validates the final brief and one exporter derives both formats.
 
+## Review the submission
+
+| Run | Brief | Trace |
+| --- | --- | --- |
+| Clear request, Software Engineer in San Francisco | [Markdown](samples/clear/brief.md) · [JSON](samples/clear/brief.json) | [Request and pause log](samples/clear/run.json) |
+| Ambiguous request, Engineer in Texas | [Markdown](samples/ambiguous/brief.md) · [JSON](samples/ambiguous/brief.json) | [Questions and answers](samples/ambiguous/run.json) |
+
+[One-page design write-up](WRITEUP.md) · [Narrated walkthrough](https://github.com/Debarghya1508/talent-market-scout/releases/tag/v1.0.0)
+
 ## Evidence and limitations
 
 - Ten supporting posts and at least 25% coverage earn Medium. High requires 30 supporting posts, 60% coverage, and no logged degradation. The lower tier is Low. Coverage is defined per insight, using working feeds for volume, dated ads for recency, and supporting ads for pay and skills.
@@ -51,4 +60,4 @@ LangChain binds `search_jobs` to the model. The graph validates its proposed tit
 - Publication dates can be missing. Updated dates help select ads but never count as first publication. Board outages, thin results, and analysis fallbacks appear in run notes. AI mode may incur model costs and sends hiring scope and public posting excerpts to the configured provider.
 - Checkpoints live in the process. A production deployment would require durable storage and per-user authorization.
 
-Run regression tests with `python -m unittest discover -s tests -v`. See the [one-page write-up](WRITEUP.md) for design tradeoffs.
+Run regression tests with `python -m unittest discover -s tests -v`.
