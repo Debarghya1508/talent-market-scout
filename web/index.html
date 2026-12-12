@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Create a talent market brief from live job listings with a human-reviewed search.">
+  <title>Talent Market Scout</title>
+  <link rel="stylesheet" href="/styles.css">
+  <script type="module" src="/app.js"></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="shell header-row">
+      <a class="product" href="/"><span class="mark" aria-hidden="true">T</span> Talent Market Scout</a>
+      <nav aria-label="Project links">
+        <a href="https://github.com/Debarghya1508/talent-market-scout">Source code</a>
+        <a href="https://github.com/Debarghya1508/talent-market-scout/blob/main/WRITEUP.md">Design write-up</a>
+      </nav>
+    </div>
+  </header>
+  <main class="shell">
+    <section class="intro">
+      <p class="eyebrow">HIRING INTELLIGENCE</p>
+      <h1>Scout the hiring market.</h1>
+      <p>Benchmark advertised pay, employer demand, and skills using live job listings.</p>
+    </section>
+    <div class="workspace">
+      <section class="panel intake" aria-labelledby="request-title">
+        <h2 id="request-title">Hiring request</h2>
+        <form id="request">
+          <label for="role">Job title</label>
+          <input id="role" name="role" placeholder="Software Engineer" maxlength="100" autocomplete="off">
+          <label for="location">Location</label>
+          <input id="location" name="location" placeholder="San Francisco, CA" maxlength="100" autocomplete="off">
+          <details class="options">
+            <summary>Search options</summary>
+            <label for="seniority">Seniority</label>
+            <select id="seniority" name="seniority"><option value="">Any seniority</option><option>Junior</option><option>Senior</option><option>Staff</option><option>Lead</option><option>Principal</option></select>
+            <label for="mode">Work mode</label>
+            <select id="mode" name="mode"><option value="">Any work mode</option><option value="remote">Remote</option><option value="hybrid">Hybrid</option><option value="on-site">On-site</option></select>
+            <label for="currency">Pay currency</label>
+            <select id="currency" name="currency"><option>USD</option><option>CAD</option><option>GBP</option><option>EUR</option><option>INR</option><option>AUD</option></select>
+          </details>
+          <button class="primary" type="submit" id="run">Generate brief</button>
+        </form>
+        <div class="examples" aria-label="Sample requests">
+          <button type="button" id="clear-example">Try a clear request</button>
+          <button type="button" id="ambiguous-example">Try an ambiguous request</button>
+        </div>
+      </section>
+      <section class="panel work" aria-labelledby="result-title">
+        <h2 id="result-title">Market brief</h2>
+        <p id="status" role="status" aria-live="polite">Enter a hiring request or choose an example.</p>
+        <div id="continuation"></div>
+        <div id="result"></div>
+      </section>
+    </div>
+    <footer>Live data from public Greenhouse feeds. Coverage reflects a selected panel of employers.</footer>
+  </main>
+</body>
+</html>

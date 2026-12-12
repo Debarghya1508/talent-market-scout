@@ -1,0 +1,17 @@
+{
+  "name": "talent-market-scout-web",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node build.mjs",
+    "test": "node --test test.mjs"
+  },
+  "dependencies": {
+    "@langchain/core": "^1.1.0",
+    "@langchain/langgraph": "^1.7.1",
+    "zod": "^4.5.0"
+  },
+  "devDependencies": {
+    "esbuild-wasm": "^0.27.0"
+  }
+}

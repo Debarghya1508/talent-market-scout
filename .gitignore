@@ -9,3 +9,5 @@ __pycache__/
 *.py[cod]
 output/
 .cache/
+web/node_modules/
+web/dist/
