@@ -6,7 +6,7 @@ from langgraph.types import Command
 
 from scout.analysis import pay_signal, verify_skills
 from scout.graph import build_graph, initial_state
-from scout.models import BatchSkills, Clarification, HiringRequest, Posting
+from scout.models import BatchSkills, HiringRequest, Posting
 
 TODAY = date(2026, 12, 12)
 
@@ -24,8 +24,6 @@ class FakeModel:
     model_name = "test-model"
 
     def with_structured_output(self, schema, method):
-        if schema is Clarification:
-            return SimpleNamespace(invoke=lambda _messages: Clarification(questions=[]))
         return SimpleNamespace(invoke=lambda _messages: None)
 
     def bind_tools(self, tools, tool_choice):

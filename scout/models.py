@@ -17,10 +17,6 @@ class Question(BaseModel):
     text: str
 
 
-class Clarification(BaseModel):
-    questions: list[Question] = Field(max_length=3)
-
-
 class SearchPlan(BaseModel):
     titles: list[str] = Field(min_length=1, max_length=6)
     location: str
