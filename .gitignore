@@ -1,0 +1,11 @@
+.env
+.env.*
+!.env.example
+*.pdf
+.assessment-preview/
+.scout-deps/
+.venv/
+__pycache__/
+*.py[cod]
+output/
+.cache/

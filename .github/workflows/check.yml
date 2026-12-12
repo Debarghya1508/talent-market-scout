@@ -1,0 +1,52 @@
+name: Verify agent
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: python -m pip install -r requirements.txt
+      - run: python -m unittest discover -s tests -v
+  samples:
+    if: github.event_name == 'workflow_dispatch'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: read
+      models: read
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: python -m pip install -r requirements.txt
+      - name: Capture live runs
+        env:
+          OPENAI_API_KEY: ${{ github.token }}
+          OPENAI_BASE_URL: https://models.github.ai/inference
+          OPENAI_MODEL: openai/gpt-4.1-mini
+        run: |
+          set -o pipefail
+          mkdir -p output/clear output/ambiguous
+          python -m scout.cli --role "Software Engineer" --location "San Francisco, CA" --out output/clear | tee output/clear/terminal.txt
+          printf 'not sure\nAustin, TX\nSoftware Engineer\n' |
+            python -m scout.cli --role Engineer --location Texas --out output/ambiguous | tee output/ambiguous/terminal.txt
+          python -c "import json,pathlib; bs=[json.loads(p.read_text()) for p in pathlib.Path('output').glob('*/brief.json')]; assert len(bs)==2; assert all(b['evidence'] for b in bs); assert any(a['selected_by']=='model' for b in bs for a in b['run_notes']['search_attempts']); assert any(b['run_notes']['analysis_batches'].get('model') for b in bs)"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: live-samples
+          path: output
