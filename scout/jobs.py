@@ -14,7 +14,7 @@ BOARDS = {
     "affirm": "Affirm", "airbnb": "Airbnb", "anthropic": "Anthropic",
     "asana": "Asana", "chime": "Chime", "cloudflare": "Cloudflare",
     "coinbase": "Coinbase", "datadog": "Datadog", "discord": "Discord",
-    "doordash": "DoorDash", "figma": "Figma", "gusto": "Gusto",
+    "doordashusa": "DoorDash USA", "figma": "Figma", "gusto": "Gusto",
     "instacart": "Instacart", "mongodb": "MongoDB", "pinterest": "Pinterest",
     "reddit": "Reddit", "robinhood": "Robinhood", "stripe": "Stripe",
 }

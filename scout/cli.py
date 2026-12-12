@@ -68,7 +68,7 @@ def main():
         parser.error(str(error))
 
     graph = build_graph(model)
-    thread = {"configurable": {"thread_id": str(uuid4())}, "recursion_limit": 50}
+    thread = {"configurable": {"thread_id": str(uuid4())}, "recursion_limit": 50, "max_concurrency": 4}
     print(f"Thread {thread['configurable']['thread_id'][:8]}", flush=True)
     result = graph.invoke(initial_state(request, model, args.approve_plan), thread)
     interruptions = []

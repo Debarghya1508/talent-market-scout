@@ -97,9 +97,8 @@ def dictionary_skills(text: str) -> dict[str, str]:
     for name, aliases in SKILLS.items():
         for alias in aliases:
             pattern = skill_pattern(alias)
-            match = re.search(pattern, text, 0 if alias == "go" else re.IGNORECASE)
-            if alias == "go":
-                match = re.search(skill_pattern("Go"), text)
+            match = (re.search(skill_pattern("Go"), text) if alias == "go"
+                     else re.search(pattern, text, re.IGNORECASE))
             if match:
                 skills[name] = match[0]
                 break
@@ -148,6 +147,9 @@ def build_brief(state) -> Brief:
     jobs = [Posting.model_validate(job) for job in state["postings"]]
     count = len(jobs)
     warnings = list(state["warnings"])
+    fallback_searches = sum(attempt["selected_by"] == "fallback" for attempt in state["attempts"])
+    if fallback_searches:
+        warnings.append(f"Search model fallback used in {fallback_searches} attempt(s).")
     skills_by_id, methods = {}, Counter()
     for batch in state.get("batches", []):
         skills_by_id.update(batch["skills"])
@@ -193,10 +195,9 @@ def build_brief(state) -> Brief:
     all_ids = [job.id for job in jobs]
     salary_ids = [job.posting_id for job in evidence if job.annual_midpoint is not None]
     skill_ids = sorted({identifier for name in top for identifier in by_skill[name]})
-    insight = lambda topic, finding, ids, coverage: Insight(
-        topic=topic, finding=finding, posting_count=len(ids), posting_ids=ids,
-        confidence=confidence(len(ids), coverage, degraded),
-    )
+    def insight(topic, finding, ids, coverage):
+        return Insight(topic=topic, finding=finding, posting_count=len(ids), posting_ids=ids,
+                       confidence=confidence(len(ids), coverage, degraded))
     if count >= 60 and len(recent) >= 25 and len(employer_counts) >= 6 and not state["warnings"]:
         outlook = Outlook(rating="Hard to fill", reason="Many recent ads across several employers indicate strong demand-side pressure.")
     elif 10 <= count <= 20 and len(known) / count >= 0.8 and len(employer_counts) <= 4 and len(recent) <= 5 and not state["warnings"]:

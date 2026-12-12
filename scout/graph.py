@@ -1,5 +1,5 @@
 """Graph orchestration. External work starts after the human checkpoints."""
-from datetime import date
+from datetime import date, datetime, timezone
 import json
 import operator
 import os
@@ -262,5 +262,5 @@ def build_graph(model=None, provider=load_boards, checkpointer=None):
 
 
 def initial_state(request: HiringRequest, model, approval: bool = False) -> ScoutState:
-    return {"original_request": request.model_dump(), "today": date.today().isoformat(), "rules_only": model is None,
+    return {"original_request": request.model_dump(), "today": datetime.now(timezone.utc).date().isoformat(), "rules_only": model is None,
             "model_name": model.model_name if model is not None else "", "approve": approval}
